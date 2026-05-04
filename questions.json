@@ -1,0 +1,1207 @@
+{
+  "title": "Ôn tập trắc nghiệm Giáo dục Chính trị",
+  "subtitle": "Kinh tế chính trị & Triết học Mác - Lênin",
+  "source": "Cao Đẳng Việt Mỹ",
+  "questions": [
+    {
+      "question": "Sản xuất hàng hóa là gì?",
+      "options": {
+        "A": "Là sản xuất ra sản phẩm nhằm đáp ứng nhu cầu của người khác thông qua trao đổi, mua bán.",
+        "B": "Là sản xuất ra sản phẩm có ích cho mọi người.",
+        "C": "Là sản xuất ra sản phẩm nhằm thỏa mãn nhu cầu cho người sản xuất.",
+        "D": "Là sản xuất ra sản phẩm có giá trị sử dụng cao."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 1
+    },
+    {
+      "question": "Sản xuất hàng hóa ra đời, tồn tại trong điều kiện nào sau đây?",
+      "options": {
+        "A": "Xuất hiện giai cấp tư sản.",
+        "B": "Có sự tách biệt tuyệt đối về kinh tế giữa những người sản xuất.",
+        "C": "Xuất hiện sự phân công lao động xã hội và có sự tách biệt tương đối về kinh tế giữa những người sản xuất.",
+        "D": "Xuất hiện chế độ tư hữu tư nhân về tư liệu sản xuất."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 2
+    },
+    {
+      "question": "Sản xuất hàng hóa tồn tại trong xã hội nào?",
+      "options": {
+        "A": "Trong mọi xã hội.",
+        "B": "Trong chế độ nô lệ, phong kiến, chủ nghĩa tư bản.",
+        "C": "Trong các xã hội có phân công lao động xã hội và sự tách biệt tương đối về kinh tế giữa những người sản xuất.",
+        "D": "Chỉ có trong chủ nghĩa tư bản."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 3
+    },
+    {
+      "question": "Mệnh đề nào dưới đây không phải là đặc trưng của sản xuất hàng hóa?",
+      "options": {
+        "A": "Sản xuất được chuyên môn hóa ngày càng cao.",
+        "B": "Thị trường ngày càng mở rộng.",
+        "C": "Liên hệ giữa các ngành, các vùng, các nước ngày càng chặt chẽ.",
+        "D": "Sản phẩm làm ra nhằm thỏa mãn nhu cầu người sản xuất."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 4
+    },
+    {
+      "question": "Đâu không phải ưu thế của sản xuất hàng hóa?",
+      "options": {
+        "A": "Gia tăng không hạn chế của thị trường là động lực mạnh mẽ thúc đẩy sản xuất phát triển.",
+        "B": "Cạnh tranh là động lực thúc đẩy lực lượng sản xuất phát triển.",
+        "C": "Giao lưu kinh tế và văn hóa trong nước và quốc tế ngày càng phát triển.",
+        "D": "Phân hóa giàu - nghèo."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 5
+    },
+    {
+      "question": "Hàng hóa là gì?",
+      "options": {
+        "A": "Là sản phẩm của lao động, thoả mãn những nhu cầu nhất định nào đó của con người thông qua trao đổi, mua bán.",
+        "B": "Là những sản phẩm có thể thoả mãn được nhu cầu nhất định nào đó của con người.",
+        "C": "Là mọi sản phẩm thoả mãn nhu cầu của con người.",
+        "D": "Cả 3 phương án kia đều đúng."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 6
+    },
+    {
+      "question": "Chọn phương án đúng về giá trị sử dụng của hàng hóa?",
+      "options": {
+        "A": "Là tính chất có ích, công dụng của vật thể đó có thể thỏa mãn một nhu cầu nào đó của người mua.",
+        "B": "Là nội dung vật chất của của cải không kể hình thức xã hội của nó như thế nào.",
+        "C": "Là giá trị sử dụng cho người mua, cho xã hội.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 7
+    },
+    {
+      "question": "Giá trị trao đổi của hàng hóa là gì?",
+      "options": {
+        "A": "Là khả năng trao đổi của hàng hóa.",
+        "B": "Là sự phân biệt về chất giữa hai hàng hóa.",
+        "C": "Là tỷ lệ so sánh về mặt lượng giữa hai hàng hóa.",
+        "D": "Nội dung vật chất của hàng hóa."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 8
+    },
+    {
+      "question": "Giá trị của hàng hóa được xác định bởi yếu tố nào sau đây?",
+      "options": {
+        "A": "Sự khan hiếm của hàng hóa.",
+        "B": "Sự hao phí sức lao động của con người nói chung.",
+        "C": "Lao động trừu tượng của người sản xuất hàng hóa.",
+        "D": "Công dụng hàng hóa."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 9
+    },
+    {
+      "question": "Yếu tố nào được xác định là thực thể của giá trị hàng hóa?",
+      "options": {
+        "A": "Lao động cụ thể.",
+        "B": "Lao động trừu tượng.",
+        "C": "Lao động giản đơn.",
+        "D": "Lao động phức tạp."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 10
+    },
+    {
+      "question": "Giá trị hàng hóa được tạo ra từ đâu?",
+      "options": {
+        "A": "Từ sản xuất hàng hóa.",
+        "B": "Từ phân phối hàng hóa.",
+        "C": "Từ trao đổi hàng hóa.",
+        "D": "Cả sản xuất, phân phối và trao đổi hàng hóa."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 11
+    },
+    {
+      "question": "Lao động cụ thể là gì?",
+      "options": {
+        "A": "Là lao động có ích của người sản xuất hàng hóa xét dưới hình thức cụ thể của một nghề nghiệp chuyên môn nhất định.",
+        "B": "Là lao động của người sản xuất hàng hóa xét dưới hình thức hao phí sức lực nói chung của con người.",
+        "C": "Là lao động cá biệt của người sản xuất kết tinh trong hàng hóa.",
+        "D": "Cả 3 phương án kia đều đúng."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 12
+    },
+    {
+      "question": "Lao động trừu tượng là gì?",
+      "options": {
+        "A": "Là lao động không xác định được kết quả cụ thể.",
+        "B": "Là lao động của người sản xuất hàng hóa xét dưới hình thức hao phí sức lực nói chung của con người, không kể đến hình thức cụ thể của nó như thế nào.",
+        "C": "Là lao động của những người sản xuất nói chung.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 13
+    },
+    {
+      "question": "Tính chất hai mặt của lao động sản xuất hàng hóa đó là gì?",
+      "options": {
+        "A": "Lao động cụ thể và lao động tư nhân.",
+        "B": "Lao động giản đơn và lao động phức tạp.",
+        "C": "Lao động cụ thể và lao động trừu tượng.",
+        "D": "Lao động quá khứ và lao động sống."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 14
+    },
+    {
+      "question": "Ai là người phát hiện ra tính chất hai mặt của lao động sản xuất hàng hóa?",
+      "options": {
+        "A": "A.Smith.",
+        "B": "D.Ricardo.",
+        "C": "C.Mác.",
+        "D": "Ph.Ăngghen."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 15
+    },
+    {
+      "question": "“Lao động là cha, còn đất là mẹ của mọi của cải”. Khái niệm lao động trong câu nói này là lao động gì?",
+      "options": {
+        "A": "Lao động giản đơn.",
+        "B": "Lao động phức tạp.",
+        "C": "Lao động cụ thể.",
+        "D": "Lao động trừu tượng."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 16
+    },
+    {
+      "question": "Lao động phức tạp là gì?",
+      "options": {
+        "A": "Là lao động tạo ra các sản phẩm chất lượng cao, tinh vi.",
+        "B": "Là lao động có nhiều thao tác phức tạp.",
+        "C": "Là lao động phải trải qua đào tạo, huấn luyện mới làm được.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 17
+    },
+    {
+      "question": "Chọn phán đoán sai về lao động phức tạp?",
+      "options": {
+        "A": "Trong cùng một thời gian lao động, lao động phức tạp tạo ra nhiều giá trị hơn lao động giản đơn.",
+        "B": "Lao động phức tạp là lao động giản đơn nhân bội lên.",
+        "C": "Lao động phức tạp là lao động trong môi trường đặc biệt.",
+        "D": "Lao động phức tạp là lao động trải qua đào tạo, huấn luyện."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 18
+    },
+    {
+      "question": "Tác động của nhân tố nào dưới đây làm thay đổi lượng giá trị của một đơn vị sản phẩm?",
+      "options": {
+        "A": "Cường độ lao động.",
+        "B": "Năng suất lao động.",
+        "C": "Cả cường độ lao động và năng suất lao động.",
+        "D": "Mức độ nặng nhọc của lao động."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 19
+    },
+    {
+      "question": "Thước đo lượng giá trị xã hội của hàng hoá được tính bằng yếu tố nào?",
+      "options": {
+        "A": "Thời gian lao động cá biệt của người sản xuất.",
+        "B": "Thời gian lao động xã hội cần thiết.",
+        "C": "Thời gian lao động của người có năng suất lao động trung bình trong xã hội.",
+        "D": "Thời gian lao động của người có cường độ lao động trung bình trong xã hội."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 20
+    },
+    {
+      "question": "Giá trị cá biệt của hàng hóa do yếu tố nào quyết định?",
+      "options": {
+        "A": "Hao phí lao động xã hội cần thiết quyết định.",
+        "B": "Hao phí lao động của ngành quyết định.",
+        "C": "Hao phí lao động cá biệt của người sản xuất quyết định.",
+        "D": "Giá trị sử dụng của hàng hóa quyết định."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 21
+    },
+    {
+      "question": "Năng suất lao động nào quyết định giá trị xã hội của hàng hóa?",
+      "options": {
+        "A": "Năng suất lao động cá biệt.",
+        "B": "Năng suất lao động xã hội.",
+        "C": "Năng suất lao động của những người sản xuất hàng hóa.",
+        "D": "Năng suất lao động cá biệt và năng suất lao động xã hội."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 22
+    },
+    {
+      "question": "Tăng cường độ lao động nghĩa là gì? Chọn phương án sai.",
+      "options": {
+        "A": "Lao động khẩn trương hơn.",
+        "B": "Lao động nặng nhọc hơn.",
+        "C": "Thời gian lao động kéo dài hơn.",
+        "D": "Thời gian lao động được phân bổ hợp lý hơn."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 23
+    },
+    {
+      "question": "Tăng năng suất lao động và tăng cường độ lao động giống nhau ở điểm nào?",
+      "options": {
+        "A": "Đều làm giá trị đơn vị hàng hóa giảm.",
+        "B": "Đều làm tăng số sản phẩm sản xuất ra trong một thời gian.",
+        "C": "Đều làm tăng lượng lao động hao phí trong 1 đơn vị thời gian.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 24
+    },
+    {
+      "question": "Giá cả hàng hóa là gì?",
+      "options": {
+        "A": "Giá trị của hàng hóa.",
+        "B": "Quan hệ về lượng giữa hàng và tiền.",
+        "C": "Tổng của chi phí sản xuất và lợi nhuận.",
+        "D": "Biểu hiện bằng tiền của giá trị hàng hóa."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 25
+    },
+    {
+      "question": "Yếu tố bên trong quyết định giá cả hàng hóa là gì?",
+      "options": {
+        "A": "Giá trị của hàng hóa.",
+        "B": "Quan hệ cung cầu về hàng hóa.",
+        "C": "Giá trị sử dụng của hàng hóa.",
+        "D": "Mẫu mã của hàng hóa."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 26
+    },
+    {
+      "question": "Nhân tố nào sau đây không ảnh hưởng đến giá cả hàng hóa?",
+      "options": {
+        "A": "Quan hệ cung cầu về hàng hoá trên thị trường.",
+        "B": "Sức mua của tiền, tình trạng độc quyền.",
+        "C": "Giá trị hàng hóa.",
+        "D": "Kim loại dùng làm tiền tệ."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 27
+    },
+    {
+      "question": "Trong mối quan hệ giữa giá cả và giá trị của hàng hóa thì:",
+      "options": {
+        "A": "Giá cả là cơ sở của giá trị.",
+        "B": "Giá trị là cơ sở của giá cả.",
+        "C": "Giá trị xoay xung quanh trục giá cả.",
+        "D": "Giá cả không tác động gì đến giá trị."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 28
+    },
+    {
+      "question": "Trong lịch sử phát triển của nền sản xuất hàng hóa có mấy hình thái giá trị?",
+      "options": {
+        "A": "Có hai hình thái.",
+        "B": "Có ba hình thái.",
+        "C": "Có bốn hình thái.",
+        "D": "Có năm hình thái."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 29
+    },
+    {
+      "question": "Sự phát triển các hình thái giá trị trong nền kinh tế hàng hóa biểu hiện thông qua những hình thái cụ thể nào sau đây? Chọn phương án sai.",
+      "options": {
+        "A": "Hình thái giá trị giản đơn hay ngẫu nhiên.",
+        "B": "Hình thái giá trị đầy đủ hay mở rộng.",
+        "C": "Hình thái chung của giá trị và hình thái tiền tệ.",
+        "D": "Hình thái biểu hiện tương đối của giá trị sử dụng."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 30
+    },
+    {
+      "question": "Thực chất giá trị thặng dư là gì?",
+      "options": {
+        "A": "Bộ phận giá trị dôi ra ngoài chi phí tư bản.",
+        "B": "Phần tiền lời mà chủ tư bản thu được sau quá trình sản xuất.",
+        "C": "Một bộ phận giá trị mới dôi ra ngoài giá trị sức lao động do công nhân làm thuê tạo ra và bị nhà tư bản chiếm không.",
+        "D": "Toàn bộ giá trị mới do công nhân làm thuê tạo ra."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 31
+    },
+    {
+      "question": "Thực chất của tư bản là gì?",
+      "options": {
+        "A": "Là giá trị mang lại giá trị thặng dư bằng cách bóc lột lao động không công của công nhân làm thuê.",
+        "B": "Là toàn bộ số tiền của nhà tư bản có được.",
+        "C": "Là toàn bộ tư liệu sản xuất của xã hội.",
+        "D": "Là toàn bộ tư bản trả cho lao động làm thuê."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 32
+    },
+    {
+      "question": "Tư bản bất biến (c) là bộ phận tư bản nào?",
+      "options": {
+        "A": "Bộ phận tư bản sản xuất dùng để mua sức lao động.",
+        "B": "Bộ phận tư bản biến thành tư liệu sản xuất mà giá trị được bảo toàn và chuyển nguyên vẹn vào sản phẩm.",
+        "C": "Bộ phận tư bản dùng để mua nguyên, nhiên, vật liệu và sức lao động.",
+        "D": "Bộ phận tư bản đầu tư cho sản xuất."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 33
+    },
+    {
+      "question": "Tư bản khả biến (v) là bộ phận tư bản nào?",
+      "options": {
+        "A": "Bộ phận tư bản tồn tại dưới dạng giá trị sức lao động và nguyên, nhiên, vật liệu…",
+        "B": "Bộ phận tư bản dùng để mua sức lao động, trong quá trình sử dụng sức lao động đó, nó đã tạo ra lượng giá trị mới lớn hơn giá trị bản thân nó.",
+        "C": "Bộ phận tư bản tồn tại dưới dạng giá trị tư liệu sản xuất.",
+        "D": "Là bộ phận tư bản được đầu tư cho sản xuất."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 34
+    },
+    {
+      "question": "Vai trò của tư bản khả biến (v) là:",
+      "options": {
+        "A": "Trực tiếp tạo ra giá trị sử dụng.",
+        "B": "Trực tiếp tạo ra giá trị thặng dư.",
+        "C": "Trực tiếp tạo ra giá cả.",
+        "D": "Gián tiếp tạo ra giá trị thặng dư."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 35
+    },
+    {
+      "question": "Căn cứ vào đâu để chia tư bản thành tư bản bất biến và tư bản khả biến?",
+      "options": {
+        "A": "Tốc độ chu chuyển chung của tư bản.",
+        "B": "Phương thức chuyển giá trị các bộ phận tư bản sang sản phẩm.",
+        "C": "Vai trò các bộ phận tư bản trong quá trình sản xuất giá trị thặng dư.",
+        "D": "Sự thay đổi về lượng trong quá trình sản xuất."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 36
+    },
+    {
+      "question": "Tỷ suất giá trị thặng dư là gì?",
+      "options": {
+        "A": "Là tỷ lệ phần trăm giữa giá trị thặng dư và tư bản ứng trước.",
+        "B": "Là tỷ lệ phần trăm giữa giá trị thặng dư và tư bản khả biến.",
+        "C": "Là tỷ lệ phần trăm giữa giá trị thặng dư và tư bản bất biến.",
+        "D": "Là tỷ lệ phần trăm giữa giá trị thặng dư và tư bản lưu động."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 37
+    },
+    {
+      "question": "Khối lượng giá trị thặng dư là gì?",
+      "options": {
+        "A": "Là tích số giữa tỷ suất giá trị thặng dư và tổng tư bản khả biến đã được sử dụng.",
+        "B": "Là tích số giữa tỷ suất giá trị thặng dư và tổng tư bản bất biến đã được sử dụng.",
+        "C": "Là tích số giữa tỷ suất giá trị thặng dư và tổng tư bản cố định đã được sử dụng.",
+        "D": "Là tích số giữa tỷ suất giá trị thặng dư và tổng tư bản lưu động đã được sử dụng."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 38
+    },
+    {
+      "question": "Nhà tư bản thu giá trị thặng dư tuyệt đối bằng cách nào?",
+      "options": {
+        "A": "Kéo dài thời gian lao động trong ngày.",
+        "B": "Tăng năng suất lao động.",
+        "C": "Nâng cao năng suất trong ngành sản xuất tư liệu tiêu dùng.",
+        "D": "Giảm thời gian lao động tất yếu, tăng thời gian lao động thặng dư tương ứng."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 39
+    },
+    {
+      "question": "Với phương pháp sản xuất giá trị thặng dư tuyệt đối, chọn mệnh đề sai.",
+      "options": {
+        "A": "Giá trị sức lao động không đổi.",
+        "B": "Thời gian lao động cần thiết thay đổi.",
+        "C": "Ngày lao động thay đổi.",
+        "D": "Thời gian lao động thặng dư thay đổi."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 40
+    },
+    {
+      "question": "Trong phương pháp sản xuất giá trị thặng dư tuyệt đối, người lao động muốn giảm thời gian lao động trong ngày còn nhà đầu tư lại muốn kéo dài thời gian lao động trong ngày, giới hạn tối thiểu của ngày lao động là bao nhiêu?",
+      "options": {
+        "A": "Thấp thời gian lao động cần thiết.",
+        "B": "Bằng thời gian lao động cần thiết.",
+        "C": "Do nhà tư bản quy định.",
+        "D": "Lớn hơn thời gian lao động cần thiết."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 41
+    },
+    {
+      "question": "Phương pháp sản xuất giá trị thặng dư tuyệt đối có những hạn chế nào?",
+      "options": {
+        "A": "Gặp phải sự phản kháng quyết liệt của công nhân.",
+        "B": "Năng suất lao động không đổi.",
+        "C": "Không thỏa mãn khát vọng giá trị thặng dư của nhà tư bản.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 42
+    },
+    {
+      "question": "Những ý kiến dưới đây về phương pháp sản xuất giá trị thặng dư tương đối, ý kiến nào đúng?",
+      "options": {
+        "A": "Ngày lao động không thay đổi.",
+        "B": "Thời gian lao động cần thiết và giá trị sức lao động thay đổi.",
+        "C": "Thời gian lao động thăng dư thay đổi.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 43
+    },
+    {
+      "question": "Những nhận xét dưới đây về phương pháp sản xuất giá trị thặng dư tuyệt đối, nhận xét nào là không đúng?",
+      "options": {
+        "A": "Chủ yếu áp dụng ở giai đoạn đầu của chủ nghĩa tư bản khi kỹ thuật còn thủ công lạc hậu.",
+        "B": "Giá trị sức lao động không thay đổi.",
+        "C": "Ngày lao động không thay đổi.",
+        "D": "Thời gian lao động thặng dư thay đổi."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 44
+    },
+    {
+      "question": "Điểm giống nhau giữa phương pháp giá trị thặng dư tuyệt đối và phương pháp giá trị thặng dư tương đối là gì?",
+      "options": {
+        "A": "Đều làm cho thời gian lao động thặng dư tăng lên.",
+        "B": "Công nhân tạo ra giá trị thặng dư và bị nhà tư bản chiếm không.",
+        "C": "Đều làm cho tỷ suất giá trị thặng dư tăng lên.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 45
+    },
+    {
+      "question": "Giá trị thặng dư tuyệt đối là giá trị thặng dư có được do:",
+      "options": {
+        "A": "Kéo dài ngày lao động.",
+        "B": "Tăng năng suất lao động.",
+        "C": "Giữ nguyên thời gian lao động trong ngày.",
+        "D": "Rút ngắn ngày lao động."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 46
+    },
+    {
+      "question": "Giá trị thặng dư tương đối là giá trị thặng dư có được do đâu? Chọn phương án sai.",
+      "options": {
+        "A": "Tăng sản lượng, làm rút ngắn thời gian lao động cần thiết.",
+        "B": "Tăng cường độ lao động, làm rút ngắn thời gian lao động cần thiết.",
+        "C": "Tăng năng suất lao động xã hội, làm rút ngắn thời gian lao động cần thiết.",
+        "D": "Tăng năng suất lao động cá biệt, làm rút ngắn thời gian lao động cá biệt."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 47
+    },
+    {
+      "question": "Giá trị thặng dư siêu ngạch là giá trị thặng dư có được do?",
+      "options": {
+        "A": "Giá cả cá biệt của hàng hóa thấp hơn giá trị xã hội của nó.",
+        "B": "Giá trị cá biệt của hàng hóa bằng giá trị xã hộicủa nó.",
+        "C": "Giá trị xã hội của hàng hóa thấp hơn giá trị cá biệtcủa nó.",
+        "D": "Giá trị cá biệt của hàng hóa thấp hơn giá trị xã hộicủa nó."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 48
+    },
+    {
+      "question": "Thực chất giá trị thặng dư siêu ngạch là gì?",
+      "options": {
+        "A": "Một hình thức biến tướng của lợi nhuận.",
+        "B": "Một hình thức biến tướng của giá trị thặng dư tuyệt đối.",
+        "C": "Một hình thức biến tướng của giá trị hàng hóa.",
+        "D": "Một hình thức biến tướng của giá trị thặng dư tương đối."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 49
+    },
+    {
+      "question": "Nguồn gốc giá trị thặng dư siêu ngạch?",
+      "options": {
+        "A": "Tăng năng suất lao động xã hội.",
+        "B": "Tăng năng suất lao động cá biệt.",
+        "C": "Tăng cường độ lao động.",
+        "D": "Cải tiến, hợp lý hóa sản xuất trong toàn bộ nền kinh tế."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 50
+    },
+    {
+      "question": "Giá trị thặng dư tương đối và giá trị thặng dư siêu ngạch có điểm gì giống nhau?",
+      "options": {
+        "A": "Đều dựa trên tiền đề tăng năng suất lao động.",
+        "B": "Rút ngắn thời gian lao động cần thiết.",
+        "C": "Kéo dài thời gian lao động thặng dư.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "A",
+      "topic": "Kinh tế chính trị",
+      "id": 51
+    },
+    {
+      "question": "Nhận xét giá trị thặng dư tương đối và giá trị thặng dư siêu ngạch, chọn phương án đúng?",
+      "options": {
+        "A": "Giá trị thặng dư tương đối do toàn bộ giai cấp tư sản thu được.",
+        "B": "Giá trị thặng dư siêu ngạch là do một số nhà tư bản đi đầu trong ứng dụng tiến bộ kỹ thuật, giảm giá trị cá biệt.",
+        "C": "Giá trị thặng dư tương đối phản ánh trực tiếp quan hệ giai cấp tư sản và giai cấp công nhân, còn giá trị thặng dư siêu ngạch là động lực trực tiếp của các nhà tư bản.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 52
+    },
+    {
+      "question": "Quy luật kinh tế cơ bản của nền sản xuất tư bản chủ nghĩa là quy luật nào?",
+      "options": {
+        "A": "Quy luật giá trị.",
+        "B": "Quy luật giá trị thặng dư.",
+        "C": "Quy luật cạnh tranh.",
+        "D": "Quy luật cung – cầu."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 53
+    },
+    {
+      "question": "Vì sao quy luật sản xuất giá trị thặng dư là quy luật kinh tế cơ bản của chủ nghĩa tư bản? Vì:",
+      "options": {
+        "A": "Quy định mục đích và phương tiện để đạt tới mục đích của chủ nghĩa tư bản.",
+        "B": "Là động lực phát triển của chủ nghĩa tư bản.",
+        "C": "Quyết định sự vận động của chủ nghĩa tư bản.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 54
+    },
+    {
+      "question": "Biểu hiện của tiền công trong xã hội tư bản là gì?",
+      "options": {
+        "A": "Là giá trị của hàng hóa sức lao động.",
+        "B": "Là giá cả của hàng hóa sức lao động.",
+        "C": "Là giá cả của lao động.",
+        "D": "Là giá trị tư liệu tiêu dùng của giai cấp công nhân."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 55
+    },
+    {
+      "question": "Tiền công tính theo thời gian là:",
+      "options": {
+        "A": "Tiền công được trả căn cứ vào năng suất làm việc của người công nhân.",
+        "B": "Tiền công được trả căn cứ vào thời gian làm việc của người công nhân.",
+        "C": "Tiền công được trả căn cứ vào mức độ phức tạp của công việc của người công nhân.",
+        "D": "Tiền công được trả căn cứ vào hiệu quả làm việc của người công nhân."
+      },
+      "answer": "B",
+      "topic": "Kinh tế chính trị",
+      "id": 56
+    },
+    {
+      "question": "Về mặt khách quan, tiền công chịu ảnh hưởng của những nhân tố nào? Chọn phương án sai.",
+      "options": {
+        "A": "Giá trị của sức lao động.",
+        "B": "Quan hệ cung cầu trên thị trường lao động.",
+        "C": "Giá trị (sức mua) của tiền.",
+        "D": "Sự quyết định của nhà tư bản."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 57
+    },
+    {
+      "question": "Tiền công tính theo thời gian và tiền công tính theo sản phẩm có quan hệ với nhau như thế nào?",
+      "options": {
+        "A": "Không có quan hệ gì.",
+        "B": "Hai hình thức tiền công áp dụng cho các loại công việc có đặc điểm khác nhau.",
+        "C": "Trả công theo sản phẩm dễ quản lý hơn trả công theo thời gian.",
+        "D": "Tiền công tính theo sản phẩm là hình thức chuyển hóa của tiền công tính theo thời gian."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 58
+    },
+    {
+      "question": "Tiền công danh nghĩa phụ thuộc các nhân tố nào?",
+      "options": {
+        "A": "Trình độ chuyên môn và kinh nghiệm của người lao động.",
+        "B": "Mức độ phức tạp hay đơn giản của công việc.",
+        "C": "Quan hệ cung cầu về hàng hóa sức lao động.",
+        "D": "Cả ba phương án kia đều đúng."
+      },
+      "answer": "D",
+      "topic": "Kinh tế chính trị",
+      "id": 59
+    },
+    {
+      "question": "Tiền công thực tế là gì?",
+      "options": {
+        "A": "Là tổng số tiền nhận được thực tế trong một tháng.",
+        "B": "Là số tiền trong sổ lương + tiền thưởng + các nguồn thu nhập khác.",
+        "C": "Là số lượng hàng hóa và dịch vụ mua được bằng tiền công danh nghĩa.",
+        "D": "Là giá cả của sức lao động."
+      },
+      "answer": "C",
+      "topic": "Kinh tế chính trị",
+      "id": 60
+    },
+    {
+      "question": "Vấn đề cơ bản của triết học là gì?",
+      "options": {
+        "A": "Mối quan hệ giữa vật chất và ý thức.",
+        "B": "Mối quan hệ giữa con người và tự nhiên.",
+        "C": "Mối quan hệ giữa lý trí và tình cảm.",
+        "D": "Mối quan hệ giữa khoa học và tôn giáo."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 61
+    },
+    {
+      "question": "Quan điểm của triết học Mác-Lênin về nguồn gốc xã hội của ý thức:",
+      "options": {
+        "A": "Lao động tạo ra ngôn ngữ, ngôn ngữ tạo ra ý thức.",
+        "B": "Lao động, cùng với lao động là ngôn ngữ, là hai sức kích thích chủ yếu hình thành nên ý thức con người.",
+        "C": "Lao động tạo ra ý thức của lao động, ngôn ngữ tạo ra ý thức có ngôn ngữ.",
+        "D": "Lao động tạo ra kinh nghiệm, ngôn ngữ tạo ra tư duy."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 62
+    },
+    {
+      "question": "Nhân tố cơ bản, trực tiếp tạo thành nguồn gốc xã hội của ý thức:",
+      "options": {
+        "A": "Lao động và ngôn ngữ.",
+        "B": "Lao động trí óc và lao động chân tay.",
+        "C": "Thực tiễn kinh tế và lao động.",
+        "D": "Lao động và nghiên cứu khoa học."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 63
+    },
+    {
+      "question": "Quan điểm nào là của Chủ nghĩa duy vật biện chứng?",
+      "options": {
+        "A": "Vật chất và ý thức là hai lĩnh vực riêng biệt không cái nào liên quan đến cái nào.",
+        "B": "Ý thức có trước vật chất và quyết định vật chất.",
+        "C": "Vật chất có trước ý thức và quyết định ý thức.",
+        "D": "Vật chất và ý thức không cái nào quyết định cái nào."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 64
+    },
+    {
+      "question": "Theo triết học Mác - Lênin, vai trò của ý thức đối với vật chất là gì?",
+      "options": {
+        "A": "Ý thức sinh ra vật chất.",
+        "B": "Ý thức và vật chất không có mối quan hệ với nhau.",
+        "C": "Ý thức có vai trò quyết định đối với vật chất.",
+        "D": "Ý thức có thể tác động trở lại vật chất thông qua hoạt động thực tiễn của con người."
+      },
+      "answer": "D",
+      "topic": "Triết học",
+      "id": 65
+    },
+    {
+      "question": "Quan điểm của triết học Mác-Lênin về bản chất của ý thức?",
+      "options": {
+        "A": "Bản chất của ý thức con người là sự sáng tạo.",
+        "B": "Ý thức là sự phản ánh năng động, sáng tạo lại hiện thực theo nhu cầu của thực tiễn xã hội.",
+        "C": "Ý thức mang bản chất trực giác.",
+        "D": "Ý thức có bản chất là tư duy."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 66
+    },
+    {
+      "question": "Điền tiếp vào chỗ trống: Ý thức...",
+      "options": {
+        "A": "Có thể sáng tạo ra thế giới khách quan.",
+        "B": "Không thể sáng tạo ra thế giới khách quan.",
+        "C": "Có thể sáng tạo ra thế giới khách quan thông qua thực tiễn.",
+        "D": "Không có ý kiến đúng."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 67
+    },
+    {
+      "question": "Tác nhân nào khiến cho sự phản ánh ý thức có tính phức tạp, năng động và sáng tạo?",
+      "options": {
+        "A": "Sự tò mò.",
+        "B": "Sự tưởng tượng.",
+        "C": "Thực tiễn xã hội.",
+        "D": "Sự giao tiếp."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 68
+    },
+    {
+      "question": "Phép biện chứng duy vật bao gồm những nguyên lý, quy luật cơ bản nào?",
+      "options": {
+        "A": "1 nguyên lý, 1 quy luật.",
+        "B": "2 nguyên lý, 2 quy luật.",
+        "C": "2 nguyên lý, 3 quy luật.",
+        "D": "3 nguyên lý, 3 quy luật."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 69
+    },
+    {
+      "question": "\"Phép biện chứng duy vật\" bao gồm những nguyên lý cơ bản nào?",
+      "options": {
+        "A": "Nguyên lý về mối liên hệ.",
+        "B": "Nguyên lý về tính hệ thống, cấu trúc.",
+        "C": "Nguyên lý về mối liên hệ phổ biến và sự phát triển.",
+        "D": "Nguyên lý về sự vận động và sự phát triển."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 70
+    },
+    {
+      "question": "Theo phép biện chứng duy vật, mối liên hệ có ở đâu?",
+      "options": {
+        "A": "Trong tự nhiên.",
+        "B": "Trong xã hội.",
+        "C": "Trong tư duy.",
+        "D": "Tất cả các đáp án đều đúng."
+      },
+      "answer": "D",
+      "topic": "Triết học",
+      "id": 71
+    },
+    {
+      "question": "Đâu là nội dung nguyên lý của phép biện chứng duy vật về mối liên hệ phổ biến của các sự vật và hiện tượng?",
+      "options": {
+        "A": "Các sự vật và hiện tượng trong thế giới tồn tại tách rời nhau, giữa chúng không có sự phụ thuộc, ràng buộc lẫn nhau.",
+        "B": "Các sự vật có sự liên hệ tác động nhau nhưng không có sự chuyển hóa lẫn nhau.",
+        "C": "Sự vật khác nhau ở về bề ngoài, do chủ quan con người quy định, bản chất sự vật không có gì khác nhau.",
+        "D": "Thế giới là một chỉnh thể bao gồm các sự vật, các quá trình tách biệt nhau, vừa có liên hệ qua lại, vừa tham nhập và chuyển hóa lẫn nhau."
+      },
+      "answer": "D",
+      "topic": "Triết học",
+      "id": 72
+    },
+    {
+      "question": "Đâu là quan niệm của phép biện chứng duy vật về cơ sở các mối liên hệ?",
+      "options": {
+        "A": "Cơ sở sự liên hệ tác động qua lại giữa các sự vật và hiện tượng ở ý thức, cảm giác con người.",
+        "B": "Cơ sở liên hệ, tác động qua lại giữa các sự vật là ở ý niệm về sự thống nhất thế giới.",
+        "C": "Cơ sở sự liên hệ giữa các sự vật là các lực bên ngoài có tính chất ngẫu nhiên đối với các sự vật.",
+        "D": "Sự liên hệ qua lại giữa các sự vật, hiện tượng được xác định thông nhất vật chất có thể giải thích."
+      },
+      "answer": "D",
+      "topic": "Triết học",
+      "id": 73
+    },
+    {
+      "question": "Từ nguyên lý về “mối liên hệ phổ biến” của “Phép biện chứng duy vật” chúng ta rút ra những nguyên tắc phương pháp luận nào cho hoạt động lý luận và thực tiễn?",
+      "options": {
+        "A": "Quan điểm phát triển.",
+        "B": "Quan điểm lịch sử - cụ thể.",
+        "C": "Quan điểm toàn diện.",
+        "D": "Quan điểm toàn diện, lịch sử - cụ thể."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 74
+    },
+    {
+      "question": "Nguyên lý về mối liên hệ phổ biến theo quan điểm của triết học Mác - Lênin?",
+      "options": {
+        "A": "Là sự qui định, sự tác động và sự chuyển hóa lẫn nhau giữa các sự vật hiện tượng, hay giữa các mặt của một sự vật một hiện tượng trong thế giới khách quan.",
+        "B": "Là những thuật ngữ do con người đặt ra nhằm liên hệ các sự vật hiện tượng trong thế giới với nhau.",
+        "C": "Cả a và b đều đúng.",
+        "D": "Bao gồm cả ba quan điểm trên."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 75
+    },
+    {
+      "question": "Khi vận dụng quan điểm toàn diện của triết học Mác - Lênin, cần phải khắc phục quan điểm nào?",
+      "options": {
+        "A": "Phiến diện.",
+        "B": "Chủ quan duy ý chí.",
+        "C": "Thực tiễn.",
+        "D": "Bảo thủ, trì trệ."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 76
+    },
+    {
+      "question": "Quan điểm nào sau đây khi xem xét sự vật hiện tượng chỉ thấy một mặt, một mối liên hệ ... mà không thấy nhiều mặt, nhiều mối liên hệ?",
+      "options": {
+        "A": "Phiến diện, siêu hình.",
+        "B": "Chủ quan duy ý chí.",
+        "C": "Thực tiễn.",
+        "D": "Nguyên biệt."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 77
+    },
+    {
+      "question": "Nguyên lý về sự phát triển theo quan điểm của triết học Mác - Lênin:",
+      "options": {
+        "A": "Là một trường hợp đặc biệt của sự vận động. Là một quá trình vận động biến đổi từ chất cũ sang chất mới. Là kết quả của một quá trình đấu tranh giữa các mặt đối lập bên trong các sự vật hiện tượng của thế giới hiện thực khách quan.",
+        "B": "Phát triển là một quá trình tiến lên liên tục trơn tru, không có những bước quanh co phức tạp không mẫu thuẫn.",
+        "C": "Do sự tác động của những thế lực siêu tự nhiên thần bí tôn giáo hoặc của ý thức nói chung.",
+        "D": "Bao gồm cả ba quan điểm trên."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 78
+    },
+    {
+      "question": "Theo quan điểm của triết học Mác - Lênin, phát triển là:",
+      "options": {
+        "A": "Vận động.",
+        "B": "Xu hướng chung của sự vận động của sự vật, hiện tượng.",
+        "C": "Sự thay đổi về lượng trong quá trình vận động của vật chất.",
+        "D": "Sự thay đổi về chất trong quá trình vận động của vật chất."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 79
+    },
+    {
+      "question": "Mặt thứ nhất vấn đề cơ bản của triết học là gì?",
+      "options": {
+        "A": "Mối quan hệ giữa vật chất và ý thức.",
+        "B": "Mối quan hệ giữa vật chất và vận động.",
+        "C": "Mối quan hệ giữa vật chất và tinh thần.",
+        "D": "Mối quan hệ giữa vật chất và cảm giác."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 80
+    },
+    {
+      "question": "Điểm chung nhất quán của các nhà triết học duy vật từ thời cổ đại cho đến thời kỳ hiện đại khi giải quyết vấn đề cơ bản của triết học là gì?",
+      "options": {
+        "A": "Đều thừa nhận sự tồn tại khách quan của thế giới vật chất, lấy bản thân giới tự nhiên để giải thích tự nhiên.",
+        "B": "Đều thừa nhận sự tồn tại khách quan của thế giới tinh thần, lấy bản thân tinh thần để giải thích tự nhiên.",
+        "C": "Đều thừa nhận sự tồn tại khách quan của vật chất và ý thức, lấy cả vật chất và ý thức để giải thích giới tự nhiên.",
+        "D": "Đều thừa nhận sự tồn tại khách quan của thế giới vật chất, lấy vật chất để giải thích vật chất."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 81
+    },
+    {
+      "question": "Muốn hiểu đúng bản chất của ý thức chúng ta cần xem xét nó trong mối quan hệ qua lại với yếu tố nào?",
+      "options": {
+        "A": "Sáng tạo.",
+        "B": "Tinh thần.",
+        "C": "Vật chất.",
+        "D": "Bản chất."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 82
+    },
+    {
+      "question": "Trong nền sản xuất xã hội, điều gì sẽ xảy ra khi quan hệ sản xuất trở thành \"xiềng xích\" kìm hãm sự phát triển của lực lượng sản xuất?",
+      "options": {
+        "A": "Lực lượng sản xuất tiếp tục phát triển một cách tự phát.",
+        "B": "Cần phải xóa bỏ quan hệ sản xuất cũ, thiết lập quan hệ sản xuất mới phù hợp.",
+        "C": "Quan hệ sản xuất tự điều chỉnh để phù hợp với lực lượng sản xuất.",
+        "D": "Nền sản xuất xã hội sẽ trì trệ và không thể phát triển."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 83
+    },
+    {
+      "question": "Theo C. Mác, điều gì quyết định sự thay đổi các quan hệ xã hội trong lịch sử?",
+      "options": {
+        "A": "Ý thức hệ và tư tưởng của giai cấp thống trị.",
+        "B": "Sự phát triển của lực lượng sản xuất.",
+        "C": "Sự thay đổi trong quan niệm về đạo đức và công lý.",
+        "D": "Sự can thiệp của các yếu tố siêu nhiên."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 84
+    },
+    {
+      "question": "Quan hệ sản xuất tác động trở lại lực lượng sản xuất thông qua yếu tố nào?",
+      "options": {
+        "A": "Sự phù hợp biện chứng giữa quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất.",
+        "B": "Các chính sách kinh tế của nhà nước.",
+        "C": "Sự tiến bộ của khoa học và công nghệ.",
+        "D": "Nhu cầu ngày càng tăng của thị trường."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 85
+    },
+    {
+      "question": "Trạng thái phù hợp của quan hệ sản xuất với lực lượng sản xuất được hiểu như thế nào?",
+      "options": {
+        "A": "Quan hệ sản xuất hoàn toàn đồng nhất với lực lượng sản xuất.",
+        "B": "Quan hệ sản xuất là \"hình thức phát triển\" của lực lượng sản xuất và \"tạo địa bàn đầy đủ\" cho lực lượng sản xuất phát triển.",
+        "C": "Quan hệ sản xuất kìm hãm sự phát triển của lực lượng sản xuất.",
+        "D": "Quan hệ sản xuất luôn đi sau sự phát triển của lực lượng sản xuất."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 86
+    },
+    {
+      "question": "Điều gì sẽ xảy ra nếu quan hệ sản xuất không phù hợp với lực lượng sản xuất?",
+      "options": {
+        "A": "Kìm hãm, thậm chí phá hoại lực lượng sản xuất.",
+        "B": "Thúc đẩy lực lượng sản xuất phát triển nhanh hơn.",
+        "C": "Tạo điều kiện cho khoa học và công nghệ phát triển.",
+        "D": "Làm tăng năng suất lao động."
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 87
+    },
+    {
+      "question": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất có phạm vi tác động như thế nào?",
+      "options": {
+        "A": "Chỉ tác động trong một số giai đoạn lịch sử nhất định.",
+        "B": "Chỉ tác động trong các xã hội cộng sản chủ nghĩa.",
+        "C": "Là quy luật phổ biến tác động trong toàn bộ tiến trình lịch sử nhân loại.",
+        "D": "Chỉ tác động trong các xã hội tư bản chủ nghĩa."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 88
+    },
+    {
+      "question": "Trong xã hội xã hội chủ nghĩa, điều gì là tất yếu để sự phù hợp giữa quan hệ sản xuất và lực lượng sản xuất diễn ra?",
+      "options": {
+        "A": "Duy trì chế độ tư hữu về tư liệu sản xuất.",
+        "B": "Thiết lập chế độ công hữu về tư liệu sản xuất chủ yếu.",
+        "C": "Phát triển kinh tế tư nhân.",
+        "D": "Tăng cường vai trò của nhà nước trong quản lý kinh tế."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 89
+    },
+    {
+      "question": "Trong thực tiễn, muốn phát triển kinh tế, cần bắt đầu từ đâu?",
+      "options": {
+        "A": "Phát triển các ngành dịch vụ.",
+        "B": "Phát triển lực lượng sản xuất, trước hết là phát triển lực lượng lao động và công cụ lao động.",
+        "C": "Xây dựng cơ sở hạ tầng hiện đại.",
+        "D": "Thu hút vốn đầu tư nước ngoài."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 90
+    },
+    {
+      "question": "Theo chủ nghĩa duy vật lịch sử, điều gì quyết định bản chất và tính chất của quan hệ sản xuất?",
+      "options": {
+        "A": "Quan hệ sở hữu về tư liệu sản xuất",
+        "B": "Quan hệ quản lý sản xuất",
+        "C": "Quan hệ phân phối sản phẩm",
+        "D": "Cả A, B và C đều đúng"
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 91
+    },
+    {
+      "question": "Trong mối quan hệ biện chứng giữa lực lượng sản xuất và quan hệ sản xuất, yếu tố nào quyết định?",
+      "options": {
+        "A": "Lực lượng sản xuất",
+        "B": "Quan hệ sản xuất",
+        "C": "Cả hai yếu tố",
+        "D": "Không yếu tố nào"
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 92
+    },
+    {
+      "question": "Theo chủ nghĩa duy vật lịch sử, điều gì là cơ sở để giải thích các hiện tượng thuộc kiến trúc thượng tầng?",
+      "options": {
+        "A": "Tư tưởng",
+        "B": "Chính trị",
+        "C": "Kinh tế",
+        "D": "Văn hóa"
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 93
+    },
+    {
+      "question": "Trong xã hội có giai cấp, yếu tố nào đóng vai trò là công cụ của giai cấp thống trị trong kiến trúc thượng tầng?",
+      "options": {
+        "A": "Tôn giáo",
+        "B": "Nhà nước",
+        "C": "Đạo đức",
+        "D": "Nghệ thuật"
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 94
+    },
+    {
+      "question": "Theo triết học Mác – Lênin, động lực thúc đẩy con người hoạt động trong tiến trình lịch sử là gì?",
+      "options": {
+        "A": "Nhu cầu vật chất và lợi ích",
+        "B": "Ý thức hệ",
+        "C": "Truyền thống văn hóa",
+        "D": "Áp lực xã hội"
+      },
+      "answer": "A",
+      "topic": "Triết học",
+      "id": 95
+    },
+    {
+      "question": "Theo C. Mác và Ph. Ăngghen, yếu tố nào là nhân tố quyết định trong quá trình lịch sử xét đến cùng?",
+      "options": {
+        "A": "Tư tưởng chính trị",
+        "B": "Sản xuất và tái sản xuất ra đời sống hiện thực",
+        "C": "Đấu tranh giai cấp",
+        "D": "Sự phát triển khoa học"
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 96
+    },
+    {
+      "question": "Theo triết học Mác – Lênin, hoạt động nào là đặc trưng riêng có của con người và xã hội loài người?",
+      "options": {
+        "A": "Tư duy trừu tượng",
+        "B": "Sáng tạo nghệ thuật",
+        "C": "Sản xuất",
+        "D": "Giao tiếp xã hội"
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 97
+    },
+    {
+      "question": "Theo V.I. Lênin, vật chất là gì?",
+      "options": {
+        "A": "Một phạm trù triết học dùng để chỉ những cảm giác của con người.",
+        "B": "Một phạm trù triết học dùng để chỉ những quan hệ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, phản ánh, và tồn tại không lệ thuộc vào cảm giác.",
+        "C": "Một phạm trù triết học dùng để chỉ tư tưởng xã hội.",
+        "D": "Một phạm trù triết học dùng để chỉ tồn tại xã hội."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 98
+    },
+    {
+      "question": "Trong định nghĩa của V.I. Lênin, đặc tính nào là duy nhất của vật chất?",
+      "options": {
+        "A": "Tồn tại trong ý thức của con người.",
+        "B": "Tồn tại với cách thức tại khách quan, tồn tại ở ngoài ý thức của chúng ta.",
+        "C": "Luôn biểu hiện dưới dạng những vật thể hữu hình, cảm tính.",
+        "D": "Không có sự khác biệt giữa vật chất và ý thức."
+      },
+      "answer": "B",
+      "topic": "Triết học",
+      "id": 99
+    },
+    {
+      "question": "Theo V.I. Lênin, trong đời sống xã hội, khách quan có ý nghĩa gì?",
+      "options": {
+        "A": "Là một xã hội những sinh vật có ý thức.",
+        "B": "Là những con người có thể tồn tại và phát triển không phụ thuộc vào ý thức.",
+        "C": "Là tồn tại xã hội không phụ thuộc vào ý thức của xã hội.",
+        "D": "Tất cả các đáp án trên."
+      },
+      "answer": "C",
+      "topic": "Triết học",
+      "id": 100
+    }
+  ]
+}
