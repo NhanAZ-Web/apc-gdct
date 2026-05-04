@@ -6,6 +6,8 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
+from teaching_notes import apply_teaching_notes
+
 
 ROOT = Path(__file__).resolve().parents[1]
 WORD_NS = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
@@ -128,11 +130,15 @@ def main() -> None:
 
     for index, question in enumerate(questions, start=1):
         question["id"] = index
+    apply_teaching_notes(questions)
 
     invalid = [
         (index, question)
         for index, question in enumerate(questions, start=1)
-        if set(question["options"]) != set("ABCD") or question["answer"] not in set("ABCD")
+        if set(question["options"]) != set("ABCD")
+        or question["answer"] not in set("ABCD")
+        or not question.get("explanation")
+        or not question.get("example")
     ]
     if invalid:
         details = "\n".join(f"Câu {index}: {question}" for index, question in invalid[:10])

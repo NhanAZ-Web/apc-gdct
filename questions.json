@@ -13,7 +13,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 1
+      "id": 1,
+      "explanation": "Sản xuất hàng hóa không phải làm ra để tự dùng, mà làm ra để người khác dùng thông qua mua bán hoặc trao đổi.",
+      "example": "Bạn nấu cơm ăn ở nhà là tự cung tự cấp; bạn làm bánh đem bán cho khách thì đó là sản xuất hàng hóa."
     },
     {
       "question": "Sản xuất hàng hóa ra đời, tồn tại trong điều kiện nào sau đây?",
@@ -25,7 +27,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 2
+      "id": 2,
+      "explanation": "Muốn có sản xuất hàng hóa phải có người chuyên làm những việc khác nhau và mỗi người tương đối độc lập về kinh tế nên cần trao đổi với nhau.",
+      "example": "Người trồng rau cần mua gạo, người trồng lúa cần mua rau, vì vậy họ đem sản phẩm ra chợ trao đổi."
     },
     {
       "question": "Sản xuất hàng hóa tồn tại trong xã hội nào?",
@@ -37,7 +41,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 3
+      "id": 3,
+      "explanation": "Sản xuất hàng hóa xuất hiện ở nơi có phân công lao động xã hội và những người sản xuất không hoàn toàn phụ thuộc vào cùng một chủ thể.",
+      "example": "Một làng có người làm gốm, người dệt vải, người trồng lúa thì nhu cầu trao đổi hàng hóa sẽ xuất hiện."
     },
     {
       "question": "Mệnh đề nào dưới đây không phải là đặc trưng của sản xuất hàng hóa?",
@@ -49,7 +55,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 4
+      "id": 4,
+      "explanation": "Nếu sản phẩm chỉ nhằm thỏa mãn nhu cầu của chính người sản xuất thì đó không phải đặc trưng của sản xuất hàng hóa.",
+      "example": "Trồng rau chỉ để nhà mình ăn thì chưa phải sản xuất hàng hóa; trồng rau để bán mới đúng tinh thần hàng hóa."
     },
     {
       "question": "Đâu không phải ưu thế của sản xuất hàng hóa?",
@@ -61,7 +69,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 5
+      "id": 5,
+      "explanation": "Phân hóa giàu nghèo là mặt trái hoặc hệ quả xã hội, không phải ưu thế của sản xuất hàng hóa.",
+      "example": "Cạnh tranh giúp nhiều cửa hàng cải tiến, nhưng cũng có người kinh doanh thua lỗ và bị tụt lại."
     },
     {
       "question": "Hàng hóa là gì?",
@@ -73,7 +83,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 6
+      "id": 6,
+      "explanation": "Hàng hóa phải có ích cho con người và được đem ra trao đổi, mua bán. Chỉ có ích thôi chưa đủ.",
+      "example": "Cái áo bạn may để bán là hàng hóa; cái áo bạn tự may để mặc thì không đi vào trao đổi."
     },
     {
       "question": "Chọn phương án đúng về giá trị sử dụng của hàng hóa?",
@@ -85,7 +97,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 7
+      "id": 7,
+      "explanation": "Giá trị sử dụng là công dụng của vật, thỏa mãn nhu cầu của người mua hoặc xã hội, nên cả ba ý đều đúng.",
+      "example": "Điện thoại có giá trị sử dụng vì giúp nghe gọi, học online, chụp ảnh và làm việc."
     },
     {
       "question": "Giá trị trao đổi của hàng hóa là gì?",
@@ -97,7 +111,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 8
+      "id": 8,
+      "explanation": "Giá trị trao đổi nói về tỷ lệ đổi được giữa hàng này với hàng khác, tức là mặt lượng trong trao đổi.",
+      "example": "Nếu 1 kg gạo đổi được 2 kg khoai thì đó là một tỷ lệ giá trị trao đổi."
     },
     {
       "question": "Giá trị của hàng hóa được xác định bởi yếu tố nào sau đây?",
@@ -109,7 +125,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 9
+      "id": 9,
+      "explanation": "Trong kinh tế chính trị Mác - Lênin, giá trị hàng hóa do lao động trừu tượng kết tinh trong hàng hóa tạo nên.",
+      "example": "Hai sản phẩm khác nhau nhưng đều tốn sức lao động của con người, phần hao phí chung đó là nền của giá trị."
     },
     {
       "question": "Yếu tố nào được xác định là thực thể của giá trị hàng hóa?",
@@ -121,7 +139,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 10
+      "id": 10,
+      "explanation": "Thực thể của giá trị là lao động trừu tượng, tức hao phí sức lao động nói chung, không xét nghề cụ thể.",
+      "example": "Thợ may và thợ mộc làm việc khác nhau, nhưng đều hao phí sức lực và thời gian lao động."
     },
     {
       "question": "Giá trị hàng hóa được tạo ra từ đâu?",
@@ -133,7 +153,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 11
+      "id": 11,
+      "explanation": "Giá trị được tạo ra trong quá trình sản xuất, còn phân phối và trao đổi chủ yếu làm giá trị được chuyển dịch hoặc thực hiện.",
+      "example": "Chiếc bàn có giá trị từ lúc thợ mộc làm ra nó, không phải đến khi đưa ra cửa hàng mới có giá trị."
     },
     {
       "question": "Lao động cụ thể là gì?",
@@ -145,7 +167,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 12
+      "id": 12,
+      "explanation": "Lao động cụ thể là lao động có hình thức nghề nghiệp rõ ràng và tạo ra một giá trị sử dụng nhất định.",
+      "example": "May áo, sửa xe, trồng rau là các lao động cụ thể vì mỗi việc tạo ra công dụng khác nhau."
     },
     {
       "question": "Lao động trừu tượng là gì?",
@@ -157,7 +181,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 13
+      "id": 13,
+      "explanation": "Lao động trừu tượng bỏ qua nghề cụ thể, chỉ nhìn phần hao phí sức lao động chung của con người.",
+      "example": "Một giờ may áo và một giờ làm bàn đều có điểm chung là tiêu hao sức lao động."
     },
     {
       "question": "Tính chất hai mặt của lao động sản xuất hàng hóa đó là gì?",
@@ -169,7 +195,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 14
+      "id": 14,
+      "explanation": "Lao động sản xuất hàng hóa có hai mặt: lao động cụ thể tạo giá trị sử dụng và lao động trừu tượng tạo giá trị.",
+      "example": "Người thợ may vừa tạo ra cái áo để mặc, vừa kết tinh thời gian lao động vào hàng hóa đó."
     },
     {
       "question": "Ai là người phát hiện ra tính chất hai mặt của lao động sản xuất hàng hóa?",
@@ -181,7 +209,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 15
+      "id": 15,
+      "explanation": "C. Mác là người chỉ ra rõ tính chất hai mặt của lao động sản xuất hàng hóa.",
+      "example": "Khi học phần hàng hóa, cứ nhớ cặp 'giá trị sử dụng - giá trị' gắn với phát hiện của C. Mác."
     },
     {
       "question": "“Lao động là cha, còn đất là mẹ của mọi của cải”. Khái niệm lao động trong câu nói này là lao động gì?",
@@ -193,7 +223,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 16
+      "id": 16,
+      "explanation": "Câu nói nhấn mạnh lao động tạo ra của cải trong hình thức cụ thể, gắn với tự nhiên như đất đai.",
+      "example": "Người nông dân trồng lúa cần lao động cụ thể như cày, gieo, chăm sóc và cần đất để tạo ra lúa."
     },
     {
       "question": "Lao động phức tạp là gì?",
@@ -205,7 +237,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 17
+      "id": 17,
+      "explanation": "Lao động phức tạp là lao động cần đào tạo, rèn luyện hoặc huấn luyện thì mới làm được.",
+      "example": "Bác sĩ phẫu thuật cần học nhiều năm nên được xem là lao động phức tạp."
     },
     {
       "question": "Chọn phán đoán sai về lao động phức tạp?",
@@ -217,7 +251,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 18
+      "id": 18,
+      "explanation": "Môi trường đặc biệt không phải tiêu chí chính. Điểm cốt lõi của lao động phức tạp là phải qua đào tạo.",
+      "example": "Làm việc trong phòng lạnh chưa chắc là lao động phức tạp; lập trình hoặc phẫu thuật thì cần đào tạo chuyên môn."
     },
     {
       "question": "Tác động của nhân tố nào dưới đây làm thay đổi lượng giá trị của một đơn vị sản phẩm?",
@@ -229,7 +265,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 19
+      "id": 19,
+      "explanation": "Năng suất lao động thay đổi số sản phẩm làm ra trong cùng thời gian, nên làm thay đổi giá trị của một đơn vị sản phẩm.",
+      "example": "Một ngày làm 10 cái áo thay vì 5 cái áo thì hao phí lao động tính trên mỗi áo giảm."
     },
     {
       "question": "Thước đo lượng giá trị xã hội của hàng hoá được tính bằng yếu tố nào?",
@@ -241,7 +279,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 20
+      "id": 20,
+      "explanation": "Giá trị xã hội không tính theo người làm nhanh hay chậm riêng lẻ, mà theo thời gian lao động xã hội cần thiết.",
+      "example": "Nếu xã hội thường mất 2 giờ để làm một sản phẩm, người làm 5 giờ không thể bắt thị trường trả theo 5 giờ."
     },
     {
       "question": "Giá trị cá biệt của hàng hóa do yếu tố nào quyết định?",
@@ -253,7 +293,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 21
+      "id": 21,
+      "explanation": "Giá trị cá biệt phụ thuộc vào hao phí lao động riêng của từng người sản xuất.",
+      "example": "Cùng làm một cái bàn, xưởng hiện đại mất 1 giờ còn xưởng thủ công mất 3 giờ, đó là khác nhau về giá trị cá biệt."
     },
     {
       "question": "Năng suất lao động nào quyết định giá trị xã hội của hàng hóa?",
@@ -265,7 +307,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 22
+      "id": 22,
+      "explanation": "Giá trị xã hội của hàng hóa do năng suất lao động xã hội quyết định, không phải chỉ do một cá nhân.",
+      "example": "Nếu toàn ngành may dùng máy mới nhanh hơn, giá trị xã hội của một chiếc áo có xu hướng giảm."
     },
     {
       "question": "Tăng cường độ lao động nghĩa là gì? Chọn phương án sai.",
@@ -277,7 +321,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 23
+      "id": 23,
+      "explanation": "Tăng cường độ lao động là làm khẩn trương hơn, nặng nhọc hơn hoặc kéo dài hơn, không phải sắp xếp thời gian hợp lý.",
+      "example": "Bắt công nhân làm nhanh hơn trong 8 giờ là tăng cường độ; lập lịch khoa học hơn là quản lý thời gian."
     },
     {
       "question": "Tăng năng suất lao động và tăng cường độ lao động giống nhau ở điểm nào?",
@@ -289,7 +335,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 24
+      "id": 24,
+      "explanation": "Cả tăng năng suất và tăng cường độ đều có thể làm tăng số sản phẩm trong một khoảng thời gian.",
+      "example": "Máy tốt hơn giúp làm nhiều áo hơn; làm việc nhanh và căng hơn cũng có thể làm nhiều áo hơn."
     },
     {
       "question": "Giá cả hàng hóa là gì?",
@@ -301,7 +349,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 25
+      "id": 25,
+      "explanation": "Giá cả là hình thức tiền tệ của giá trị, tức giá trị được biểu hiện bằng một số tiền.",
+      "example": "Một cuốn sách có giá 80.000 đồng nghĩa là giá trị của nó đang được biểu hiện bằng tiền."
     },
     {
       "question": "Yếu tố bên trong quyết định giá cả hàng hóa là gì?",
@@ -313,7 +363,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 26
+      "id": 26,
+      "explanation": "Yếu tố bên trong làm nền cho giá cả là giá trị hàng hóa; cung cầu chỉ làm giá cả dao động quanh nền đó.",
+      "example": "Áo khoác đắt hơn khăn tay vì thường cần nhiều nguyên liệu và lao động hơn."
     },
     {
       "question": "Nhân tố nào sau đây không ảnh hưởng đến giá cả hàng hóa?",
@@ -325,7 +377,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 27
+      "id": 27,
+      "explanation": "Giá cả chịu ảnh hưởng bởi giá trị, cung cầu, sức mua tiền và độc quyền; kim loại dùng làm tiền không phải nhân tố trực tiếp trong danh sách này.",
+      "example": "Giá vé máy bay tăng dịp Tết chủ yếu do cung cầu, không phải do tiền làm từ kim loại nào."
     },
     {
       "question": "Trong mối quan hệ giữa giá cả và giá trị của hàng hóa thì:",
@@ -337,7 +391,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 28
+      "id": 28,
+      "explanation": "Giá trị là cơ sở của giá cả, còn giá cả là biểu hiện bằng tiền và có thể lên xuống quanh giá trị.",
+      "example": "Một món hàng có chi phí lao động cao thường có giá cao hơn, dù lúc khuyến mãi giá có thể giảm."
     },
     {
       "question": "Trong lịch sử phát triển của nền sản xuất hàng hóa có mấy hình thái giá trị?",
@@ -349,7 +405,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 29
+      "id": 29,
+      "explanation": "Theo trình tự phát triển, có bốn hình thái giá trị: giản đơn, đầy đủ, chung và tiền tệ.",
+      "example": "Từ đổi trực tiếp hàng lấy hàng, xã hội dần đi đến dùng tiền làm vật ngang giá chung."
     },
     {
       "question": "Sự phát triển các hình thái giá trị trong nền kinh tế hàng hóa biểu hiện thông qua những hình thái cụ thể nào sau đây? Chọn phương án sai.",
@@ -361,7 +419,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 30
+      "id": 30,
+      "explanation": "Các hình thái giá trị nói về cách biểu hiện giá trị, không có hình thái 'biểu hiện tương đối của giá trị sử dụng'.",
+      "example": "Đổi 1 con gà lấy 10 kg thóc là biểu hiện giá trị, không phải biểu hiện giá trị sử dụng."
     },
     {
       "question": "Thực chất giá trị thặng dư là gì?",
@@ -373,7 +433,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 31
+      "id": 31,
+      "explanation": "Giá trị thặng dư là phần giá trị mới công nhân tạo ra vượt quá giá trị sức lao động của họ và bị nhà tư bản chiếm hữu.",
+      "example": "Công nhân tạo ra giá trị 1 triệu đồng trong ngày nhưng tiền công tương ứng chỉ 400 nghìn, phần chênh lệch là nguồn giá trị thặng dư."
     },
     {
       "question": "Thực chất của tư bản là gì?",
@@ -385,7 +447,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 32
+      "id": 32,
+      "explanation": "Tư bản không chỉ là tiền hay máy móc, mà là giá trị dùng để sinh ra giá trị thặng dư bằng cách bóc lột lao động làm thuê.",
+      "example": "Tiền nằm trong két chưa là tư bản; tiền dùng thuê lao động sản xuất để thu lợi nhuận mới mang tính tư bản."
     },
     {
       "question": "Tư bản bất biến (c) là bộ phận tư bản nào?",
@@ -397,7 +461,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 33
+      "id": 33,
+      "explanation": "Tư bản bất biến là phần tư bản biến thành tư liệu sản xuất, giá trị của nó được chuyển vào sản phẩm chứ không tự tăng thêm.",
+      "example": "Máy móc, nhà xưởng, nguyên liệu chuyển dần giá trị vào hàng hóa được sản xuất."
     },
     {
       "question": "Tư bản khả biến (v) là bộ phận tư bản nào?",
@@ -409,7 +475,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 34
+      "id": 34,
+      "explanation": "Tư bản khả biến là phần dùng mua sức lao động, vì sức lao động có thể tạo ra giá trị mới lớn hơn tiền công.",
+      "example": "Doanh nghiệp trả lương cho công nhân, nhưng lao động của họ tạo ra giá trị lớn hơn khoản lương đó."
     },
     {
       "question": "Vai trò của tư bản khả biến (v) là:",
@@ -421,7 +489,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 35
+      "id": 35,
+      "explanation": "Tư bản khả biến trực tiếp tạo ra giá trị thặng dư vì nó gắn với sức lao động sống.",
+      "example": "Máy may không tự tạo giá trị thặng dư nếu không có người lao động vận hành và sản xuất hàng hóa."
     },
     {
       "question": "Căn cứ vào đâu để chia tư bản thành tư bản bất biến và tư bản khả biến?",
@@ -433,7 +503,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 36
+      "id": 36,
+      "explanation": "Chia tư bản bất biến và khả biến dựa vào vai trò của từng bộ phận trong việc tạo giá trị thặng dư.",
+      "example": "Máy móc chỉ chuyển giá trị, còn sức lao động tạo ra giá trị mới nên hai phần có vai trò khác nhau."
     },
     {
       "question": "Tỷ suất giá trị thặng dư là gì?",
@@ -445,7 +517,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 37
+      "id": 37,
+      "explanation": "Tỷ suất giá trị thặng dư đo mức độ bóc lột sức lao động, tính bằng giá trị thặng dư chia cho tư bản khả biến.",
+      "example": "Nếu tiền lương là 100 và giá trị thặng dư là 100, tỷ suất giá trị thặng dư là 100%."
     },
     {
       "question": "Khối lượng giá trị thặng dư là gì?",
@@ -457,7 +531,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 38
+      "id": 38,
+      "explanation": "Khối lượng giá trị thặng dư phụ thuộc vào tỷ suất giá trị thặng dư và tổng tư bản khả biến được dùng.",
+      "example": "Thuê nhiều công nhân hơn hoặc tăng mức bóc lột đều có thể làm tổng giá trị thặng dư tăng."
     },
     {
       "question": "Nhà tư bản thu giá trị thặng dư tuyệt đối bằng cách nào?",
@@ -469,7 +545,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 39
+      "id": 39,
+      "explanation": "Giá trị thặng dư tuyệt đối có được bằng cách kéo dài ngày lao động khi thời gian lao động cần thiết không đổi.",
+      "example": "Nếu công nhân làm từ 8 giờ lên 10 giờ, 2 giờ tăng thêm có thể trở thành lao động thặng dư."
     },
     {
       "question": "Với phương pháp sản xuất giá trị thặng dư tuyệt đối, chọn mệnh đề sai.",
@@ -481,7 +559,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 40
+      "id": 40,
+      "explanation": "Trong giá trị thặng dư tuyệt đối, thời gian lao động cần thiết không đổi; cái thay đổi là ngày lao động và thời gian thặng dư.",
+      "example": "Tiền công đủ sống vẫn cần 4 giờ lao động, nhưng ngày làm kéo dài từ 8 lên 10 giờ."
     },
     {
       "question": "Trong phương pháp sản xuất giá trị thặng dư tuyệt đối, người lao động muốn giảm thời gian lao động trong ngày còn nhà đầu tư lại muốn kéo dài thời gian lao động trong ngày, giới hạn tối thiểu của ngày lao động là bao nhiêu?",
@@ -493,7 +573,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 41
+      "id": 41,
+      "explanation": "Giới hạn tối thiểu của ngày lao động phải bằng thời gian lao động cần thiết, vì dưới mức đó nhà tư bản không thu được giá trị thặng dư.",
+      "example": "Nếu cần 4 giờ để bù tiền công, ngày lao động không thể thấp hơn 4 giờ trong logic sản xuất tư bản."
     },
     {
       "question": "Phương pháp sản xuất giá trị thặng dư tuyệt đối có những hạn chế nào?",
@@ -505,7 +587,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 42
+      "id": 42,
+      "explanation": "Phương pháp tuyệt đối bị giới hạn vì công nhân phản kháng, năng suất không đổi và ngày lao động không thể kéo dài mãi.",
+      "example": "Bắt làm 14-16 giờ mỗi ngày dễ gây kiệt sức, đình công và giới hạn pháp luật."
     },
     {
       "question": "Những ý kiến dưới đây về phương pháp sản xuất giá trị thặng dư tương đối, ý kiến nào đúng?",
@@ -517,7 +601,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 43
+      "id": 43,
+      "explanation": "Giá trị thặng dư tương đối giữ ngày lao động không đổi nhưng rút ngắn thời gian cần thiết, làm thời gian thặng dư tăng.",
+      "example": "Ngày làm vẫn 8 giờ, nhưng nhờ năng suất cao nên thời gian bù tiền công giảm từ 4 giờ xuống 3 giờ."
     },
     {
       "question": "Những nhận xét dưới đây về phương pháp sản xuất giá trị thặng dư tuyệt đối, nhận xét nào là không đúng?",
@@ -529,7 +615,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 44
+      "id": 44,
+      "explanation": "Trong phương pháp tuyệt đối, ngày lao động có thay đổi theo hướng kéo dài, nên nói ngày lao động không thay đổi là sai.",
+      "example": "Tăng ca từ 8 giờ lên 10 giờ chính là thay đổi ngày lao động."
     },
     {
       "question": "Điểm giống nhau giữa phương pháp giá trị thặng dư tuyệt đối và phương pháp giá trị thặng dư tương đối là gì?",
@@ -541,7 +629,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 45
+      "id": 45,
+      "explanation": "Hai phương pháp đều nhằm tăng thời gian lao động thặng dư và tăng giá trị thặng dư cho nhà tư bản.",
+      "example": "Một cách là bắt làm lâu hơn, cách kia là làm phần cần thiết ngắn lại để phần thặng dư dài hơn."
     },
     {
       "question": "Giá trị thặng dư tuyệt đối là giá trị thặng dư có được do:",
@@ -553,7 +643,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 46
+      "id": 46,
+      "explanation": "Giá trị thặng dư tuyệt đối sinh ra do kéo dài ngày lao động vượt quá thời gian lao động cần thiết.",
+      "example": "Làm thêm 2 giờ sau khi đã tạo đủ giá trị bù tiền công là phần tạo giá trị thặng dư tuyệt đối."
     },
     {
       "question": "Giá trị thặng dư tương đối là giá trị thặng dư có được do đâu? Chọn phương án sai.",
@@ -565,7 +657,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 47
+      "id": 47,
+      "explanation": "Tăng cường độ lao động không phải cách đặc trưng của giá trị thặng dư tương đối; điểm chính là tăng năng suất để rút ngắn thời gian lao động cần thiết.",
+      "example": "Máy móc mới giúp làm nhanh hơn là tương đối; ép làm căng hơn là tăng cường độ."
     },
     {
       "question": "Giá trị thặng dư siêu ngạch là giá trị thặng dư có được do?",
@@ -577,7 +671,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 48
+      "id": 48,
+      "explanation": "Giá trị thặng dư siêu ngạch xuất hiện khi giá trị cá biệt của hàng hóa thấp hơn giá trị xã hội của nó.",
+      "example": "Một xưởng dùng công nghệ mới sản xuất rẻ hơn mặt bằng chung nhưng vẫn bán theo giá thị trường."
     },
     {
       "question": "Thực chất giá trị thặng dư siêu ngạch là gì?",
@@ -589,7 +685,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 49
+      "id": 49,
+      "explanation": "Giá trị thặng dư siêu ngạch là một dạng biến tướng của giá trị thặng dư tương đối vì cũng dựa vào tăng năng suất.",
+      "example": "Doanh nghiệp đi trước công nghệ thu lợi vượt trội, nhưng khi toàn ngành bắt kịp thì lợi thế mất dần."
     },
     {
       "question": "Nguồn gốc giá trị thặng dư siêu ngạch?",
@@ -601,7 +699,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 50
+      "id": 50,
+      "explanation": "Nguồn gốc trực tiếp của giá trị thặng dư siêu ngạch là năng suất lao động cá biệt cao hơn mức xã hội.",
+      "example": "Một nhà máy tự động hóa làm 1 sản phẩm trong 5 phút trong khi nơi khác mất 15 phút."
     },
     {
       "question": "Giá trị thặng dư tương đối và giá trị thặng dư siêu ngạch có điểm gì giống nhau?",
@@ -613,7 +713,9 @@
       },
       "answer": "A",
       "topic": "Kinh tế chính trị",
-      "id": 51
+      "id": 51,
+      "explanation": "Cả giá trị thặng dư tương đối và siêu ngạch đều dựa trên việc tăng năng suất lao động.",
+      "example": "Dùng máy tốt hơn làm thời gian cần để tạo một sản phẩm giảm xuống."
     },
     {
       "question": "Nhận xét giá trị thặng dư tương đối và giá trị thặng dư siêu ngạch, chọn phương án đúng?",
@@ -625,7 +727,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 52
+      "id": 52,
+      "explanation": "Các nhận xét trong ba phương án còn lại đều đúng nên chọn phương án tổng hợp.",
+      "example": "Khi gặp 'cả ba đều đúng', hãy kiểm tra từng ý nhỏ; nếu không ý nào sai thì chọn đáp án tổng hợp."
     },
     {
       "question": "Quy luật kinh tế cơ bản của nền sản xuất tư bản chủ nghĩa là quy luật nào?",
@@ -637,7 +741,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 53
+      "id": 53,
+      "explanation": "Quy luật giá trị thặng dư là quy luật kinh tế cơ bản của chủ nghĩa tư bản vì mục tiêu trung tâm là tạo và chiếm hữu giá trị thặng dư.",
+      "example": "Doanh nghiệp tư bản đầu tư không chỉ để sản xuất hàng hóa, mà để thu lợi nhuận từ giá trị thặng dư."
     },
     {
       "question": "Vì sao quy luật sản xuất giá trị thặng dư là quy luật kinh tế cơ bản của chủ nghĩa tư bản? Vì:",
@@ -649,7 +755,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 54
+      "id": 54,
+      "explanation": "Quy luật giá trị thặng dư chi phối mục đích, động lực và phương thức vận động của sản xuất tư bản chủ nghĩa.",
+      "example": "Áp lực tối đa hóa lợi nhuận dẫn tới tăng năng suất, kéo dài lao động hoặc giảm chi phí."
     },
     {
       "question": "Biểu hiện của tiền công trong xã hội tư bản là gì?",
@@ -661,7 +769,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 55
+      "id": 55,
+      "explanation": "Trong chủ nghĩa tư bản, tiền công biểu hiện ra bên ngoài như giá cả của hàng hóa sức lao động.",
+      "example": "Người lao động bán sức lao động trong một thời gian và nhận lương như giá của loại hàng hóa đặc biệt đó."
     },
     {
       "question": "Tiền công tính theo thời gian là:",
@@ -673,7 +783,9 @@
       },
       "answer": "B",
       "topic": "Kinh tế chính trị",
-      "id": 56
+      "id": 56,
+      "explanation": "Tiền công theo thời gian được trả dựa trên thời gian làm việc như giờ, ngày hoặc tháng.",
+      "example": "Nhân viên nhận 25.000 đồng mỗi giờ hoặc 8 triệu đồng mỗi tháng là tiền công theo thời gian."
     },
     {
       "question": "Về mặt khách quan, tiền công chịu ảnh hưởng của những nhân tố nào? Chọn phương án sai.",
@@ -685,7 +797,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 57
+      "id": 57,
+      "explanation": "Tiền công chịu ảnh hưởng khách quan bởi giá trị sức lao động, cung cầu lao động, giá cả sinh hoạt; không đơn giản do nhà tư bản tự quyết tuyệt đối.",
+      "example": "Khi thiếu lao động có tay nghề, lương có thể tăng dù chủ doanh nghiệp không muốn."
     },
     {
       "question": "Tiền công tính theo thời gian và tiền công tính theo sản phẩm có quan hệ với nhau như thế nào?",
@@ -697,7 +811,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 58
+      "id": 58,
+      "explanation": "Tiền công theo sản phẩm là hình thức chuyển hóa từ tiền công theo thời gian vì vẫn ngầm dựa trên lượng lao động trong một thời gian nhất định.",
+      "example": "Trả 5.000 đồng một sản phẩm nhưng định mức sản phẩm thường được tính từ năng suất trong một ca làm."
     },
     {
       "question": "Tiền công danh nghĩa phụ thuộc các nhân tố nào?",
@@ -709,7 +825,9 @@
       },
       "answer": "D",
       "topic": "Kinh tế chính trị",
-      "id": 59
+      "id": 59,
+      "explanation": "Tiền công danh nghĩa phụ thuộc vào chuyên môn, độ phức tạp công việc và cung cầu sức lao động.",
+      "example": "Một lập trình viên kinh nghiệm cao, kỹ năng hiếm, công việc khó thường có lương danh nghĩa cao hơn."
     },
     {
       "question": "Tiền công thực tế là gì?",
@@ -721,7 +839,9 @@
       },
       "answer": "C",
       "topic": "Kinh tế chính trị",
-      "id": 60
+      "id": 60,
+      "explanation": "Tiền công thực tế đo sức mua của tiền lương, tức lương mua được bao nhiêu hàng hóa và dịch vụ.",
+      "example": "Lương tăng từ 8 lên 9 triệu nhưng giá cả tăng mạnh thì tiền công thực tế có thể không tăng."
     },
     {
       "question": "Vấn đề cơ bản của triết học là gì?",
@@ -733,7 +853,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 61
+      "id": 61,
+      "explanation": "Vấn đề cơ bản của triết học xoay quanh quan hệ giữa vật chất và ý thức: cái nào có trước, cái nào quyết định cái nào.",
+      "example": "Hỏi 'thế giới vật chất có trước suy nghĩ của con người không?' chính là đang đụng tới vấn đề cơ bản của triết học."
     },
     {
       "question": "Quan điểm của triết học Mác-Lênin về nguồn gốc xã hội của ý thức:",
@@ -745,7 +867,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 62
+      "id": 62,
+      "explanation": "Triết học Mác - Lênin xem lao động và ngôn ngữ là hai yếu tố xã hội quan trọng thúc đẩy sự hình thành ý thức.",
+      "example": "Con người cùng lao động săn bắt, trồng trọt nên cần giao tiếp, từ đó tư duy và ý thức phát triển."
     },
     {
       "question": "Nhân tố cơ bản, trực tiếp tạo thành nguồn gốc xã hội của ý thức:",
@@ -757,7 +881,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 63
+      "id": 63,
+      "explanation": "Nguồn gốc xã hội trực tiếp của ý thức là lao động và ngôn ngữ.",
+      "example": "Làm việc chung buộc con người phải gọi tên sự vật, truyền kinh nghiệm và hình thành tư duy chung."
     },
     {
       "question": "Quan điểm nào là của Chủ nghĩa duy vật biện chứng?",
@@ -769,7 +895,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 64
+      "id": 64,
+      "explanation": "Chủ nghĩa duy vật biện chứng khẳng định vật chất có trước và quyết định ý thức.",
+      "example": "Bạn đói vì cơ thể cần năng lượng trước, sau đó ý thức mới nảy sinh mong muốn đi ăn."
     },
     {
       "question": "Theo triết học Mác - Lênin, vai trò của ý thức đối với vật chất là gì?",
@@ -781,7 +909,9 @@
       },
       "answer": "D",
       "topic": "Triết học",
-      "id": 65
+      "id": 65,
+      "explanation": "Ý thức không tự sinh ra vật chất, nhưng có thể tác động trở lại vật chất thông qua hoạt động thực tiễn.",
+      "example": "Ý tưởng xây cầu chỉ làm thay đổi hiện thực khi con người thiết kế, thi công và đưa cây cầu vào sử dụng."
     },
     {
       "question": "Quan điểm của triết học Mác-Lênin về bản chất của ý thức?",
@@ -793,7 +923,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 66
+      "id": 66,
+      "explanation": "Ý thức là sự phản ánh hiện thực nhưng không thụ động; nó có tính năng động, sáng tạo và gắn với nhu cầu thực tiễn xã hội.",
+      "example": "Nhìn thấy mưa, con người không chỉ ghi nhận mưa mà còn nghĩ ra áo mưa, mái che, hệ thống thoát nước."
     },
     {
       "question": "Điền tiếp vào chỗ trống: Ý thức...",
@@ -805,7 +937,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 67
+      "id": 67,
+      "explanation": "Ý thức có thể sáng tạo ra cách làm, kế hoạch, mô hình, nhưng phải thông qua thực tiễn mới biến thành hiện thực khách quan.",
+      "example": "Bạn tưởng tượng một ứng dụng học tập, nhưng phải lập trình và triển khai thì ứng dụng mới tồn tại ngoài đời."
     },
     {
       "question": "Tác nhân nào khiến cho sự phản ánh ý thức có tính phức tạp, năng động và sáng tạo?",
@@ -817,7 +951,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 68
+      "id": 68,
+      "explanation": "Thực tiễn xã hội làm sự phản ánh của ý thức trở nên phong phú, năng động và sáng tạo.",
+      "example": "Nhu cầu đi lại xa khiến con người từ xe ngựa phát triển tới xe máy, ô tô và máy bay."
     },
     {
       "question": "Phép biện chứng duy vật bao gồm những nguyên lý, quy luật cơ bản nào?",
@@ -829,7 +965,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 69
+      "id": 69,
+      "explanation": "Phép biện chứng duy vật thường được học với 2 nguyên lý cơ bản và 3 quy luật cơ bản.",
+      "example": "Hai nguyên lý là mối liên hệ phổ biến và sự phát triển; ba quy luật gồm lượng - chất, mâu thuẫn, phủ định của phủ định."
     },
     {
       "question": "\"Phép biện chứng duy vật\" bao gồm những nguyên lý cơ bản nào?",
@@ -841,7 +979,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 70
+      "id": 70,
+      "explanation": "Hai nguyên lý cơ bản là nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển.",
+      "example": "Khi học một hiện tượng xã hội, vừa xem nó liên hệ với yếu tố khác, vừa xem nó biến đổi theo thời gian."
     },
     {
       "question": "Theo phép biện chứng duy vật, mối liên hệ có ở đâu?",
@@ -853,7 +993,9 @@
       },
       "answer": "D",
       "topic": "Triết học",
-      "id": 71
+      "id": 71,
+      "explanation": "Theo phép biện chứng duy vật, mối liên hệ tồn tại trong tự nhiên, xã hội và tư duy.",
+      "example": "Thời tiết ảnh hưởng mùa màng, kinh tế ảnh hưởng đời sống, cách học ảnh hưởng kết quả tư duy."
     },
     {
       "question": "Đâu là nội dung nguyên lý của phép biện chứng duy vật về mối liên hệ phổ biến của các sự vật và hiện tượng?",
@@ -865,7 +1007,9 @@
       },
       "answer": "D",
       "topic": "Triết học",
-      "id": 72
+      "id": 72,
+      "explanation": "Nguyên lý mối liên hệ phổ biến xem thế giới là một chỉnh thể, các sự vật vừa khác nhau vừa liên hệ và tác động lẫn nhau.",
+      "example": "Giá xăng tăng có thể ảnh hưởng chi phí vận chuyển, giá hàng hóa và chi tiêu gia đình."
     },
     {
       "question": "Đâu là quan niệm của phép biện chứng duy vật về cơ sở các mối liên hệ?",
@@ -877,7 +1021,9 @@
       },
       "answer": "D",
       "topic": "Triết học",
-      "id": 73
+      "id": 73,
+      "explanation": "Cơ sở của các mối liên hệ nằm ở tính thống nhất vật chất của thế giới, không phải do cảm giác chủ quan tự bịa ra.",
+      "example": "Cây cần nước, ánh sáng, đất và khí hậu vì chúng cùng nằm trong một hệ tự nhiên vật chất."
     },
     {
       "question": "Từ nguyên lý về “mối liên hệ phổ biến” của “Phép biện chứng duy vật” chúng ta rút ra những nguyên tắc phương pháp luận nào cho hoạt động lý luận và thực tiễn?",
@@ -889,7 +1035,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 74
+      "id": 74,
+      "explanation": "Từ nguyên lý mối liên hệ phổ biến, khi xem xét sự vật cần có quan điểm toàn diện, không nhìn một phía.",
+      "example": "Đánh giá một sinh viên không chỉ nhìn điểm thi, mà còn xem quá trình học, kỹ năng, thái độ và hoàn cảnh."
     },
     {
       "question": "Nguyên lý về mối liên hệ phổ biến theo quan điểm của triết học Mác - Lênin?",
@@ -901,7 +1049,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 75
+      "id": 75,
+      "explanation": "Trong file đáp án, phương án B được gạch chân. Tuy nhiên, về lý thuyết phổ biến, nguyên lý này thường được hiểu là sự quy định, tác động và chuyển hóa lẫn nhau giữa các sự vật; bạn nên rà lại câu này với giáo viên.",
+      "example": "Nếu thi đúng theo file gốc thì chọn B; nếu học khái niệm nền tảng, hãy nhớ mối liên hệ là sự tác động qua lại của sự vật."
     },
     {
       "question": "Khi vận dụng quan điểm toàn diện của triết học Mác - Lênin, cần phải khắc phục quan điểm nào?",
@@ -913,7 +1063,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 76
+      "id": 76,
+      "explanation": "Quan điểm toàn diện yêu cầu nhìn nhiều mặt, nhiều mối liên hệ, nên cần khắc phục cách nhìn phiến diện.",
+      "example": "Chỉ thấy bạn học kém một môn rồi kết luận bạn ấy kém toàn diện là phiến diện."
     },
     {
       "question": "Quan điểm nào sau đây khi xem xét sự vật hiện tượng chỉ thấy một mặt, một mối liên hệ ... mà không thấy nhiều mặt, nhiều mối liên hệ?",
@@ -925,7 +1077,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 77
+      "id": 77,
+      "explanation": "Phiến diện, siêu hình là cách nhìn chỉ thấy một mặt, một trạng thái, không thấy quan hệ và biến đổi phong phú.",
+      "example": "Chỉ nhìn doanh thu một ngày thấp rồi kết luận cửa hàng thất bại là cách nhìn phiến diện."
     },
     {
       "question": "Nguyên lý về sự phát triển theo quan điểm của triết học Mác - Lênin:",
@@ -937,7 +1091,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 78
+      "id": 78,
+      "explanation": "Phát triển là một dạng vận động đi lên, tạo ra chất mới thông qua mâu thuẫn và sự biến đổi bên trong sự vật.",
+      "example": "Một hạt giống nảy mầm thành cây là quá trình biến đổi từ chất cũ sang chất mới."
     },
     {
       "question": "Theo quan điểm của triết học Mác - Lênin, phát triển là:",
@@ -949,7 +1105,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 79
+      "id": 79,
+      "explanation": "Phát triển là xu hướng chung của sự vận động, nhưng không phải mọi vận động đơn giản đều là phát triển.",
+      "example": "Đi qua đi lại trong phòng là vận động; học từ mất gốc đến hiểu bài là phát triển."
     },
     {
       "question": "Mặt thứ nhất vấn đề cơ bản của triết học là gì?",
@@ -961,7 +1119,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 80
+      "id": 80,
+      "explanation": "Mặt thứ nhất của vấn đề cơ bản triết học hỏi về quan hệ giữa vật chất và ý thức, nhất là cái nào có trước.",
+      "example": "Người duy vật trả lời vật chất có trước ý thức; người duy tâm thường đặt ý thức/tinh thần lên trước."
     },
     {
       "question": "Điểm chung nhất quán của các nhà triết học duy vật từ thời cổ đại cho đến thời kỳ hiện đại khi giải quyết vấn đề cơ bản của triết học là gì?",
@@ -973,7 +1133,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 81
+      "id": 81,
+      "explanation": "Các nhà duy vật nhất quán ở điểm thừa nhận thế giới vật chất tồn tại khách quan và dùng tự nhiên để giải thích tự nhiên.",
+      "example": "Sấm sét được giải thích bằng hiện tượng tự nhiên, không phải do thần linh nổi giận."
     },
     {
       "question": "Muốn hiểu đúng bản chất của ý thức chúng ta cần xem xét nó trong mối quan hệ qua lại với yếu tố nào?",
@@ -985,7 +1147,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 82
+      "id": 82,
+      "explanation": "Muốn hiểu ý thức phải đặt nó trong quan hệ với vật chất, vì ý thức là sự phản ánh thế giới vật chất.",
+      "example": "Muốn hiểu nỗi lo thi rớt, phải nhìn vào việc học, kỳ thi, điểm số và hoàn cảnh thật của người học."
     },
     {
       "question": "Trong nền sản xuất xã hội, điều gì sẽ xảy ra khi quan hệ sản xuất trở thành \"xiềng xích\" kìm hãm sự phát triển của lực lượng sản xuất?",
@@ -997,7 +1161,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 83
+      "id": 83,
+      "explanation": "Khi quan hệ sản xuất trở thành xiềng xích của lực lượng sản xuất, cần thay quan hệ cũ bằng quan hệ phù hợp hơn.",
+      "example": "Công nghệ mới cần cách tổ chức lao động mới; nếu vẫn giữ lối quản lý cũ quá chặt, sản xuất bị kìm lại."
     },
     {
       "question": "Theo C. Mác, điều gì quyết định sự thay đổi các quan hệ xã hội trong lịch sử?",
@@ -1009,7 +1175,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 84
+      "id": 84,
+      "explanation": "Theo C. Mác, sự phát triển của lực lượng sản xuất là nhân tố quyết định sâu xa làm biến đổi các quan hệ xã hội.",
+      "example": "Công nghiệp hóa làm thay đổi cách lao động, đô thị, gia đình và quan hệ giữa các tầng lớp xã hội."
     },
     {
       "question": "Quan hệ sản xuất tác động trở lại lực lượng sản xuất thông qua yếu tố nào?",
@@ -1021,7 +1189,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 85
+      "id": 85,
+      "explanation": "Quan hệ sản xuất tác động trở lại lực lượng sản xuất tùy nó phù hợp hay không phù hợp với trình độ phát triển của lực lượng sản xuất.",
+      "example": "Cơ chế thưởng tốt có thể khuyến khích năng suất; cơ chế lạc hậu có thể làm người lao động chán nản."
     },
     {
       "question": "Trạng thái phù hợp của quan hệ sản xuất với lực lượng sản xuất được hiểu như thế nào?",
@@ -1033,7 +1203,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 86
+      "id": 86,
+      "explanation": "Phù hợp nghĩa là quan hệ sản xuất tạo điều kiện, địa bàn và hình thức cho lực lượng sản xuất phát triển.",
+      "example": "Máy móc hiện đại cần quản lý, phân công và đào tạo phù hợp thì mới phát huy hiệu quả."
     },
     {
       "question": "Điều gì sẽ xảy ra nếu quan hệ sản xuất không phù hợp với lực lượng sản xuất?",
@@ -1045,7 +1217,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 87
+      "id": 87,
+      "explanation": "Quan hệ sản xuất không phù hợp có thể kìm hãm hoặc phá hoại lực lượng sản xuất.",
+      "example": "Có công nghệ mới nhưng quy định cũ cấm áp dụng thì năng suất không tăng được."
     },
     {
       "question": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất có phạm vi tác động như thế nào?",
@@ -1057,7 +1231,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 88
+      "id": 88,
+      "explanation": "Quy luật quan hệ sản xuất phù hợp với lực lượng sản xuất là quy luật phổ biến trong lịch sử xã hội loài người.",
+      "example": "Từ nông nghiệp thủ công đến công nghiệp hiện đại, cách sở hữu và tổ chức sản xuất đều biến đổi theo trình độ sản xuất."
     },
     {
       "question": "Trong xã hội xã hội chủ nghĩa, điều gì là tất yếu để sự phù hợp giữa quan hệ sản xuất và lực lượng sản xuất diễn ra?",
@@ -1069,7 +1245,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 89
+      "id": 89,
+      "explanation": "Theo quan điểm trong đề, xã hội xã hội chủ nghĩa cần chế độ công hữu về tư liệu sản xuất chủ yếu để tạo sự phù hợp.",
+      "example": "Những ngành then chốt như tài nguyên, hạ tầng quan trọng được xem là nền tảng phục vụ lợi ích chung."
     },
     {
       "question": "Trong thực tiễn, muốn phát triển kinh tế, cần bắt đầu từ đâu?",
@@ -1081,7 +1259,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 90
+      "id": 90,
+      "explanation": "Muốn phát triển kinh tế phải bắt đầu từ phát triển lực lượng sản xuất, nhất là người lao động và công cụ lao động.",
+      "example": "Đào tạo tay nghề và đầu tư máy móc tốt thường giúp năng suất tăng bền hơn chỉ kêu gọi làm chăm hơn."
     },
     {
       "question": "Theo chủ nghĩa duy vật lịch sử, điều gì quyết định bản chất và tính chất của quan hệ sản xuất?",
@@ -1093,7 +1273,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 91
+      "id": 91,
+      "explanation": "Quan hệ sở hữu về tư liệu sản xuất quyết định bản chất và tính chất của quan hệ sản xuất.",
+      "example": "Xưởng thuộc cá nhân, tập thể hay nhà nước sẽ kéo theo cách quản lý và phân phối khác nhau."
     },
     {
       "question": "Trong mối quan hệ biện chứng giữa lực lượng sản xuất và quan hệ sản xuất, yếu tố nào quyết định?",
@@ -1105,7 +1287,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 92
+      "id": 92,
+      "explanation": "Trong quan hệ biện chứng này, lực lượng sản xuất giữ vai trò quyết định vì nó là nội dung vật chất của sản xuất.",
+      "example": "Khi công nghệ sản xuất thay đổi mạnh, cách tổ chức lao động và quản lý cũng buộc phải thay đổi."
     },
     {
       "question": "Theo chủ nghĩa duy vật lịch sử, điều gì là cơ sở để giải thích các hiện tượng thuộc kiến trúc thượng tầng?",
@@ -1117,7 +1301,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 93
+      "id": 93,
+      "explanation": "Cơ sở hạ tầng kinh tế là nền để giải thích nhiều hiện tượng thuộc kiến trúc thượng tầng như chính trị, pháp luật, tư tưởng.",
+      "example": "Kinh tế thị trường phát triển thường kéo theo thay đổi về luật kinh doanh, quản trị và lối sống."
     },
     {
       "question": "Trong xã hội có giai cấp, yếu tố nào đóng vai trò là công cụ của giai cấp thống trị trong kiến trúc thượng tầng?",
@@ -1129,7 +1315,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 94
+      "id": 94,
+      "explanation": "Trong xã hội có giai cấp, nhà nước là công cụ quyền lực quan trọng của giai cấp thống trị trong kiến trúc thượng tầng.",
+      "example": "Luật pháp, bộ máy cưỡng chế và chính sách có thể bảo vệ lợi ích của giai cấp đang nắm quyền."
     },
     {
       "question": "Theo triết học Mác – Lênin, động lực thúc đẩy con người hoạt động trong tiến trình lịch sử là gì?",
@@ -1141,7 +1329,9 @@
       },
       "answer": "A",
       "topic": "Triết học",
-      "id": 95
+      "id": 95,
+      "explanation": "Nhu cầu vật chất và lợi ích là động lực trực tiếp thúc đẩy con người hoạt động trong lịch sử.",
+      "example": "Người ta lao động, học nghề, cải tiến sản xuất trước hết để sống tốt hơn và đáp ứng lợi ích của mình."
     },
     {
       "question": "Theo C. Mác và Ph. Ăngghen, yếu tố nào là nhân tố quyết định trong quá trình lịch sử xét đến cùng?",
@@ -1153,7 +1343,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 96
+      "id": 96,
+      "explanation": "Theo Mác và Ăngghen, xét đến cùng, sản xuất và tái sản xuất đời sống hiện thực là nhân tố quyết định lịch sử.",
+      "example": "Muốn xã hội tồn tại, con người phải sản xuất lương thực, nhà ở, quần áo và các điều kiện sống trước đã."
     },
     {
       "question": "Theo triết học Mác – Lênin, hoạt động nào là đặc trưng riêng có của con người và xã hội loài người?",
@@ -1165,7 +1357,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 97
+      "id": 97,
+      "explanation": "Sản xuất là hoạt động đặc trưng riêng của con người vì con người biết chế tạo công cụ và cải biến tự nhiên có mục đích.",
+      "example": "Con người không chỉ hái quả có sẵn mà còn trồng trọt, chăn nuôi, xây nhà máy."
     },
     {
       "question": "Theo V.I. Lênin, vật chất là gì?",
@@ -1177,7 +1371,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 98
+      "id": 98,
+      "explanation": "V.I. Lênin định nghĩa vật chất là phạm trù chỉ thực tại khách quan được cảm giác phản ánh và tồn tại độc lập với cảm giác.",
+      "example": "Cái bàn vẫn tồn tại trong phòng dù bạn nhắm mắt hoặc không nghĩ đến nó."
     },
     {
       "question": "Trong định nghĩa của V.I. Lênin, đặc tính nào là duy nhất của vật chất?",
@@ -1189,7 +1385,9 @@
       },
       "answer": "B",
       "topic": "Triết học",
-      "id": 99
+      "id": 99,
+      "explanation": "Đặc tính quan trọng nhất của vật chất trong định nghĩa của Lênin là tồn tại khách quan, ở ngoài và độc lập với ý thức.",
+      "example": "Mưa vẫn rơi dù bạn thích hay không thích, tin hay không tin."
     },
     {
       "question": "Theo V.I. Lênin, trong đời sống xã hội, khách quan có ý nghĩa gì?",
@@ -1201,7 +1399,9 @@
       },
       "answer": "C",
       "topic": "Triết học",
-      "id": 100
+      "id": 100,
+      "explanation": "Trong đời sống xã hội, khách quan là tồn tại xã hội không phụ thuộc vào ý thức xã hội.",
+      "example": "Giá cả tăng, thất nghiệp hoặc dân số già hóa là những hiện tượng xã hội khách quan, không mất đi chỉ vì ta không muốn nghĩ tới."
     }
   ]
 }

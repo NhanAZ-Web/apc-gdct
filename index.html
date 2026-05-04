@@ -385,6 +385,62 @@
             line-height: 1.5;
         }
 
+        .answer-explanation {
+            margin-top: 16px;
+            border: 2px solid var(--blue);
+            border-left-width: 6px;
+            border-radius: var(--radius-sm);
+            padding: 14px 16px;
+            background: var(--white);
+        }
+
+        .answer-explanation.is-correct {
+            border-color: var(--green);
+        }
+
+        .answer-explanation.is-wrong {
+            border-color: var(--red);
+        }
+
+        .explanation-status {
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--blue);
+        }
+
+        .answer-explanation.is-correct .explanation-status {
+            color: var(--green);
+        }
+
+        .answer-explanation.is-wrong .explanation-status {
+            color: var(--red);
+        }
+
+        .correct-answer-line {
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--black);
+            margin-bottom: 10px;
+        }
+
+        .explanation-block {
+            margin-top: 10px;
+        }
+
+        .explanation-label {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--blue);
+            text-transform: uppercase;
+        }
+
+        .explanation-text {
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: var(--text-primary);
+            margin-top: 2px;
+        }
+
         /* Navigation */
         .navigation {
             display: flex;
@@ -646,6 +702,18 @@
             color: var(--red) !important;
         }
 
+        .review-explanation {
+            border-top: 1px solid var(--border);
+            margin-top: 10px;
+            padding-top: 10px;
+            font-size: 0.9rem;
+            line-height: 1.55;
+        }
+
+        .review-explanation strong {
+            color: var(--blue);
+        }
+
         /* Filter tabs for review */
         .filter-tabs {
             display: flex;
@@ -771,6 +839,7 @@
                         <span class="question-number" id="questionNumber">Câu 1</span>
                 <div class="question-text" id="questionText"></div>
                 <div class="options" id="optionsContainer"></div>
+                <div class="answer-explanation hidden" id="answerExplanation" aria-live="polite"></div>
             </div>
 
                     <div class="navigation">
@@ -1026,6 +1095,8 @@
                     optionsContainer.appendChild(option);
                 });
 
+                this.renderAnswerExplanation(question, savedAnswer);
+
                 // Update navigation buttons
                 document.getElementById('prevBtn').disabled = this.currentIndex === 0;
                 
@@ -1035,6 +1106,51 @@
                 } else {
                     nextBtn.textContent = 'Tiếp theo →';
                 }
+            }
+
+            renderAnswerExplanation(question, userAnswer) {
+                const explanationBox = document.getElementById('answerExplanation');
+                explanationBox.innerHTML = '';
+
+                if (userAnswer === null) {
+                    explanationBox.className = 'answer-explanation hidden';
+                    return;
+                }
+
+                const isCorrect = userAnswer === question.answer;
+                explanationBox.className = `answer-explanation ${isCorrect ? 'is-correct' : 'is-wrong'}`;
+
+                const status = document.createElement('div');
+                status.className = 'explanation-status';
+                status.textContent = isCorrect
+                    ? 'Bạn chọn đúng. Giữ ý này lại nhé.'
+                    : `Bạn chọn ${userAnswer}. Đáp án đúng là ${question.answer}.`;
+
+                const correctAnswer = document.createElement('div');
+                correctAnswer.className = 'correct-answer-line';
+                correctAnswer.textContent = `${question.answer}. ${question.options[question.answer]}`;
+
+                explanationBox.appendChild(status);
+                explanationBox.appendChild(correctAnswer);
+                explanationBox.appendChild(this.createExplanationBlock('Vì sao?', question.explanation));
+                explanationBox.appendChild(this.createExplanationBlock('Ví dụ dễ hiểu', question.example));
+            }
+
+            createExplanationBlock(label, text) {
+                const block = document.createElement('div');
+                block.className = 'explanation-block';
+
+                const blockLabel = document.createElement('div');
+                blockLabel.className = 'explanation-label';
+                blockLabel.textContent = label;
+
+                const blockText = document.createElement('div');
+                blockText.className = 'explanation-text';
+                blockText.textContent = text || 'Chưa có giải thích cho câu này.';
+
+                block.appendChild(blockLabel);
+                block.appendChild(blockText);
+                return block;
             }
 
             selectAnswer(key) {
@@ -1152,6 +1268,7 @@
                             ${!isCorrect ? `<div style="margin-bottom: 4px">Bạn chọn: <span class="your-answer">${userAnswer || 'Chưa trả lời'}${userAnswer ? ' - ' + question.options[userAnswer] : ''}</span></div>` : ''}
                             <div>Đáp án đúng: <span>${question.answer} - ${question.options[question.answer]}</span></div>
                         </div>
+                        ${this.renderReviewExplanation(question)}
                     `;
 
                     reviewList.appendChild(card);
@@ -1160,6 +1277,25 @@
                 if (reviewList.children.length === 0) {
                     reviewList.innerHTML = '<p style="text-align: center; color: var(--text-secondary); padding: 20px;">Không có câu nào trong bộ lọc này.</p>';
                 }
+            }
+
+            renderReviewExplanation(question) {
+                return `
+                    <div class="review-explanation">
+                        <div><strong>Vì sao?</strong> ${this.escapeHTML(question.explanation || 'Chưa có giải thích cho câu này.')}</div>
+                        <div><strong>Ví dụ dễ hiểu:</strong> ${this.escapeHTML(question.example || 'Chưa có ví dụ cho câu này.')}</div>
+                    </div>
+                `;
+            }
+
+            escapeHTML(value) {
+                return String(value).replace(/[&<>"']/g, (char) => ({
+                    '&': '&amp;',
+                    '<': '&lt;',
+                    '>': '&gt;',
+                    '"': '&quot;',
+                    "'": '&#39;'
+                })[char]);
             }
 
             restart() {
